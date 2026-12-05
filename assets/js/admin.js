@@ -238,7 +238,7 @@
       if (!list.length) return '<p class="adm-empty">Ninguno.</p>';
       return '<ul class="adm-list">' + list.map(function (ev) {
         return '<li><div class="adm-li-main"><strong>' + esc(ev.titulo) + '</strong><span>' + esc(fmtWhen(ev)) + '</span>' +
-          '<span class="adm-tags">' + (ev.notificar ? '<em class="t-bell">Notificación</em>' : '') + (ev.imagenes && ev.imagenes.length ? '<em>' + ev.imagenes.length + ' cartel(es)</em>' : '') + '<em>' + esc((CATS.filter(function (c) { return c[0] === ev.categoria; })[0] || CATS[4])[1]) + '</em></span></div>' +
+          '<span class="adm-tags">' + (ev.tipo === 'aviso' ? '<em class="t-bell">Aviso (solo campana)</em>' : ev.notificar ? '<em class="t-bell">Notificación</em>' : '') + (ev.imagenes && ev.imagenes.length ? '<em>' + ev.imagenes.length + ' cartel(es)</em>' : '') + '<em>' + esc((CATS.filter(function (c) { return c[0] === ev.categoria; })[0] || CATS[4])[1]) + '</em></span></div>' +
           '<div class="adm-li-act"><button type="button" class="adm-btn sm ghost" data-edit="' + esc(ev.id) + '">Editar</button>' +
           '<button type="button" class="adm-btn sm danger" data-del="' + esc(ev.id) + '">Eliminar</button></div></li>';
       }).join('') + '</ul>';
@@ -265,6 +265,7 @@
       '<label>Lugar<input name="lugar" maxlength="160" value="' + esc(ev.lugar || '') + '"></label>' +
       '<label>Descripción<textarea name="descripcion" rows="4" maxlength="1500">' + esc(ev.descripcion || '') + '</textarea></label>' +
       '<label class="adm-check adm-not-weekly"><input type="checkbox" name="notificar"' + (ev.notificar ? ' checked' : '') + '> Mostrar en la campana de notificaciones (hasta que termine el evento)</label>' +
+      '<label class="adm-check adm-not-weekly"><input type="checkbox" name="aviso"' + (ev.tipo === 'aviso' ? ' checked' : '') + '> Es solo un aviso: se muestra en la campana hasta la fecha final, pero no en el calendario</label>' +
       '<fieldset class="adm-imgs"><legend>Carteles <small>(opcional; primero el de español)</small></legend><div class="adm-img-list"></div>' +
       '<label class="adm-file">+ Agregar cartel<input type="file" accept="image/*" multiple hidden></label></fieldset>' +
       '<div class="adm-actions"><button type="submit" class="adm-btn">Guardar evento</button></div></form>';
@@ -312,6 +313,7 @@
       if (f.lugar.value.trim()) out.lugar = f.lugar.value.trim();
       if (f.descripcion.value.trim()) out.descripcion = f.descripcion.value.trim();
       if (weekly) { out.repetir = 'semanal'; if (f.repetirHasta.value) out.repetirHasta = f.repetirHasta.value; if (ev.excepciones) out.excepciones = ev.excepciones; }
+      else if (f.aviso.checked) { out.tipo = 'aviso'; out.notificar = true; }
       else if (f.notificar.checked) out.notificar = true;
       if (!out.titulo || !out.fecha) return toast('Falta el título o la fecha.', 'error');
       if (state.editing === 'new') {

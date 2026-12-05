@@ -355,13 +355,15 @@
   // place and description. The bell shimmers and shows a red dot until the
   // visitor has opened every current notification. To add one, copy a block
   // and give it a new, unique `id`.
-  // Notifications are calendar events marked "notificar" in data/eventos.json
+  // Notifications are calendar events marked "notificar" in data/eventos.json,
+  // plus notices (tipo "aviso") that only appear in the bell.
+  //
   // (managed from the admin page). Each shows until the end of its last day.
   function toAvisos(eventos) {
     return (eventos || []).filter(function (ev) { return ev.notificar && ev.repetir !== 'semanal'; }).map(function (ev) {
       var imgs = (ev.imagenes || []).slice().sort(function (x, y) { return (x.idioma === 'en') - (y.idioma === 'en'); });
       return {
-        id: ev.id, until: PIBF.eventEnd(ev), title: ev.titulo, when: PIBF.fmtWhen(ev),
+        id: ev.id, until: PIBF.eventEnd(ev), title: ev.titulo, when: ev.tipo === 'aviso' ? 'Aviso de la iglesia' : PIBF.fmtWhen(ev),
         place: ev.lugar, description: ev.descripcion,
         images: imgs.map(function (im) { return { src: PIBF.imageUrl(im.src), alt: im.alt || ev.titulo }; })
       };

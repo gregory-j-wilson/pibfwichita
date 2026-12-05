@@ -144,7 +144,8 @@
   root.querySelector('.cal-services input').checked = showServices;
 
   P.loadData('eventos.json').then(function (d) {
-    events = (d && d.eventos) || [];
+    // Notices (tipo "aviso") only appear in the bell, not on the calendar
+    events = ((d && d.eventos) || []).filter(function (ev) { return ev.tipo !== 'aviso'; });
     root.classList.remove('cal-loading');
     render(); renderUpcoming();
   }).catch(function () {

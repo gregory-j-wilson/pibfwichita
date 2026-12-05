@@ -136,6 +136,17 @@
    "notificar": true
   },
   {
+   "id": "aviso-estacionamiento-2026-12",
+   "titulo": "Estacionamiento",
+   "tipo": "aviso",
+   "categoria": "otro",
+   "fecha": "2026-12-06",
+   "fechaFin": "2026-12-20",
+   "lugar": "856 S Green St, Wichita, KS 67211",
+   "descripcion": "Favor de dejar los espacios de estacionamiento frente al edificio para las personas mayores y/o con necesidades físicas. Si usted puede caminar sin problemas, favor de estacionarse atrás.",
+   "notificar": true
+  },
+  {
    "id": "banquete-de-varones-2026-12-12-7pm",
    "titulo": "Banquete de Varones",
    "categoria": "especial",
