@@ -136,13 +136,13 @@
    "notificar": true
   },
   {
-   "id": "banquete-de-varones-2026-12-12",
+   "id": "banquete-de-varones-2026-12-12-7pm",
    "titulo": "Banquete de Varones",
    "categoria": "especial",
    "fecha": "2026-12-12",
-   "hora": "18:00",
+   "hora": "19:00",
    "lugar": "856 S Green St, Wichita, KS 67211",
-   "descripcion": "Se invita a todos los varones de la iglesia a su banquete anual: un tiempo especial de enseñanza bíblica y buen compañerismo. El costo es de $15 por persona para cubrir la comida.",
+   "descripcion": "Se invita a todos los varones al banquete anual: un tiempo especial de enseñanza bíblica y buen compañerismo. El costo es de $15 por persona para cubrir la comida. Favor de anotarse con el hno. Pablo para saber cuántos asistirán.",
    "notificar": true
   },
   {
@@ -152,7 +152,7 @@
    "fecha": "2026-12-19",
    "hora": "18:00",
    "lugar": "856 S Green St, Wichita, KS 67211",
-   "descripcion": "Nuestro banquete anual de damas, con enseñanza bíblica, juegos y cena. El costo es de $15 por persona para la comida; favor de anotarse con la hna. Mary. Si desea participar en el juego, traiga un regalo de $10.",
+   "descripcion": "Nuestro banquete anual de damas, con enseñanza bíblica, juegos y cena. El costo es de $15 por persona para la comida; favor de anotarse con la hna. Mary lo más pronto posible. Si desea participar en el juego, traiga un regalo de $10.",
    "notificar": true
   },
   {
@@ -161,7 +161,7 @@
    "categoria": "especial",
    "fecha": "2026-12-27",
    "lugar": "856 S Green St, Wichita, KS 67211",
-   "descripcion": "No se pierda nuestro servicio Navideño. Habrá cantos, regalos y mucho más. Es una buena oportunidad para invitar a sus familiares y amigos a escuchar el Evangelio.",
+   "descripcion": "No se pierda nuestro servicio Navideño, con enseñanza bíblica, drama presentado por los niños, cantos, regalos y mucho más. Después del servicio tendremos comida de traje para convivir como iglesia. Es una buena oportunidad para invitar a sus familiares y amigos a escuchar el Evangelio.",
    "notificar": true
   },
   {
@@ -171,7 +171,7 @@
    "fecha": "2026-12-31",
    "hora": "19:00",
    "lugar": "856 S Green St, Wichita, KS 67211",
-   "descripcion": "Acompáñenos a despedir el 2026 y recibir el 2027. Será el último servicio del año y esperaremos el nuevo año con cantos, cena, juegos y en oración. ¡No se lo pierda!",
+   "descripcion": "Acompáñenos a despedir el 2026 y recibir el 2027. Será el último servicio del año y esperaremos el nuevo año con predicación, cantos, cena, juegos y en oración. ¡No se lo pierda!",
    "notificar": true
   }
  ]
