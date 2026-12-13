@@ -65,17 +65,50 @@
   // ---------- Gallery: filters + pagination + lightbox ----------
   var gallery = document.querySelector('.gallery');
   if (gallery) {
-    var all = Array.prototype.slice.call(gallery.querySelectorAll('figure'));
-    var items = all.slice(); // the photos in the current filter
+    var photos = Array.prototype.slice.call(gallery.querySelectorAll('figure'));
     var perPage = parseInt(gallery.getAttribute('data-per-page') || '0', 10);
     var pager = document.querySelector('.pager');
     var pageCount = 1;
+    var filter = 'all';
+
+    // "Todas": page 1 is a sample from every category (figures marked
+    // data-muestra="1…"), then every photo from newest to oldest (data-date;
+    // photos with the same date keep their order on the page).
+    var byDate = photos.map(function (fig, i) { return [fig, i]; }).sort(function (a, b) {
+      return (b[0].getAttribute('data-date') || '').localeCompare(a[0].getAttribute('data-date') || '') || a[1] - b[1];
+    }).map(function (x) { return x[0]; });
+    var sample = photos.filter(function (fig) { return fig.hasAttribute('data-muestra'); })
+      .sort(function (a, b) { return a.getAttribute('data-muestra') - b.getAttribute('data-muestra'); })
+      .map(function (fig) {
+        var c = fig.cloneNode(true);
+        c.removeAttribute('data-muestra');
+        c.classList.add('gal-sample');
+        gallery.insertBefore(c, gallery.firstChild);
+        return c;
+      });
+    // Keep the sample to one full page, so the timeline starts on page 2
+    if (perPage && sample.length) {
+      sample.slice(perPage).forEach(function (c) { c.remove(); });
+      sample = sample.slice(0, perPage);
+      while (sample.length % perPage) sample.push(null);
+    }
+    var all = sample.filter(Boolean).concat(photos);
+    function allItems() { return sample.length ? sample.concat(byDate) : byDate; }
+    var items = allItems(); // the photos in the current filter (null = empty slot)
+
+    var note = document.createElement('p');
+    note.className = 'gallery-note';
+    gallery.parentNode.insertBefore(note, gallery);
 
     function showPage(n) {
       all.forEach(function (fig) { fig.hidden = true; });
+      // Put the figures in display order (sample first, then newest → oldest)
+      items.forEach(function (fig) { if (fig) gallery.appendChild(fig); });
       items.forEach(function (fig, i) {
-        fig.hidden = perPage ? Math.floor(i / perPage) !== n : false;
+        if (fig) fig.hidden = perPage ? Math.floor(i / perPage) !== n : false;
       });
+      note.hidden = filter !== 'all';
+      note.textContent = n === 0 && sample.length ? 'Una muestra de todas las categorías:' : 'Todas las fotos, de la más reciente a la más antigua:';
       if (!pager) return;
       pager.querySelectorAll('[data-page]').forEach(function (b) {
         b.setAttribute('aria-current', String(+b.getAttribute('data-page') === n));
@@ -117,7 +150,8 @@
         filters.querySelectorAll('[data-filter]').forEach(function (b) {
           b.setAttribute('aria-pressed', String(b === btn));
         });
-        items = all.filter(function (fig) { return f === 'all' || fig.getAttribute('data-cat') === f; });
+        filter = f;
+        items = f === 'all' ? allItems() : byDate.filter(function (fig) { return fig.getAttribute('data-cat') === f; });
         buildPager();
         showPage(0);
       });
@@ -151,9 +185,10 @@
     var lastFocus = null;
 
     function open(i) {
-      current = (i + items.length) % items.length;
-      var btn = items[current].querySelector('button');
-      var cap = items[current].querySelector('figcaption');
+      var list = items.filter(Boolean);
+      current = (i + list.length) % list.length;
+      var btn = list[current].querySelector('button');
+      var cap = list[current].querySelector('figcaption');
       // Videos (data-video) play in the same viewer; photos show the full image
       var vid = btn.getAttribute('data-video');
       stopVideo();
@@ -183,7 +218,7 @@
     }
 
     all.forEach(function (fig) {
-      fig.querySelector('button').addEventListener('click', function () { open(items.indexOf(fig)); });
+      fig.querySelector('button').addEventListener('click', function () { open(items.filter(Boolean).indexOf(fig)); });
     });
     lb.querySelector('.lb-close').addEventListener('click', close);
     lb.querySelector('.lb-prev').addEventListener('click', function () { open(current - 1); });
