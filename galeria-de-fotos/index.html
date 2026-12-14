@@ -53,15 +53,21 @@
     <div class="page-main">
       <div class="container">
         <h1 class="page-title bold">Galería de Fotos</h1>
-        <div class="gallery-filters" role="group" aria-label="Filtrar fotos por categoría">
-          <button type="button" data-filter="all" aria-pressed="true">Todas</button>
-          <button type="button" data-filter="bautismos-2026" aria-pressed="false">Bautismos – Diciembre 2026</button>
-          <button type="button" data-filter="banquete-hombres-2026" aria-pressed="false">Banquete Navideño de Hombres 2026</button>
-          <button type="button" data-filter="nuevo-local" aria-pressed="false">Nuevo Local – 856 S Green St</button>
-          <button type="button" data-filter="valentin" aria-pressed="false">San Valentín – Feb 14, 2026</button>
-          <button type="button" data-filter="madres" aria-pressed="false">Día de las Madres 2026</button>
-          <button type="button" data-filter="branson" aria-pressed="false">Retiros en Branson</button>
-          <button type="button" data-filter="iglesia" aria-pressed="false">Vida de la Iglesia</button>
+        <div class="gallery-filters">
+          <label for="gal-cat">Categoría</label>
+          <div class="gal-select">
+            <select id="gal-cat">
+              <option value="all">Todas las fotos</option>
+              <option value="bautismos-2026">Bautismos – Diciembre 2026</option>
+              <option value="banquete-hombres-2026">Banquete Navideño de Hombres 2026</option>
+              <option value="nuevo-local">Nuevo Local – 856 S Green St</option>
+              <option value="valentin">San Valentín – Feb 14, 2026</option>
+              <option value="madres">Día de las Madres 2026</option>
+              <option value="branson">Retiros en Branson</option>
+              <option value="iglesia">Vida de la Iglesia</option>
+            </select>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
         </div>
         <div class="gallery" data-per-page="8">
           <figure data-cat="bautismos-2026" data-date="2026-12-13" data-muestra="1">

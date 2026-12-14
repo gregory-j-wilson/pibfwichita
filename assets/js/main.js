@@ -140,26 +140,32 @@
     buildPager();
     showPage(0);
 
-    // Category filter pills
+    // Category drop-down (each option shows how many photos it has)
     var filters = document.querySelector('.gallery-filters');
-    if (filters) {
-      filters.addEventListener('click', function (e) {
-        var btn = e.target.closest('[data-filter]');
-        if (!btn) return;
-        var f = btn.getAttribute('data-filter');
-        filters.querySelectorAll('[data-filter]').forEach(function (b) {
-          b.setAttribute('aria-pressed', String(b === btn));
-        });
+    var select = filters && filters.querySelector('select');
+    if (select) {
+      Array.prototype.forEach.call(select.options, function (o) {
+        var n = o.value === 'all' ? photos.length : photos.filter(function (fig) { return fig.getAttribute('data-cat') === o.value; }).length;
+        o.textContent += ' (' + n + ')';
+      });
+      var apply = function () {
+        var f = select.value;
         filter = f;
         items = f === 'all' ? allItems() : byDate.filter(function (fig) { return fig.getAttribute('data-cat') === f; });
         buildPager();
         showPage(0);
+      };
+      select.addEventListener('change', function () {
+        apply();
+        // Keep the choice in the link, so it can be shared (galeria-de-fotos/#valentin)
+        try { history.replaceState(null, '', select.value === 'all' ? location.pathname : '#' + select.value); } catch (e) {}
       });
       // Open on a category from the link, e.g. galeria-de-fotos/#valentin
       var fromHash = function () {
         var id = decodeURIComponent(location.hash.slice(1));
-        var pill = id && filters.querySelector('[data-filter="' + id.replace(/"/g, '') + '"]');
-        if (pill) { pill.click(); filters.scrollIntoView({ block: 'start' }); }
+        if (!id) return;
+        var ok = Array.prototype.some.call(select.options, function (o) { return o.value === id; });
+        if (ok) { select.value = id; apply(); filters.scrollIntoView({ block: 'start' }); }
       };
       fromHash();
       window.addEventListener('hashchange', fromHash);

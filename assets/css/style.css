@@ -745,18 +745,23 @@ font[style] { background: none !important; box-shadow: none !important; }
   gap: 48px 5.5%;
   margin-top: 40px;
 }
-.gallery-filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 36px; }
-.gallery-note { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; color: var(--navy); margin: -12px 0 24px; }
-.gallery-filters button {
-  font-family: var(--sans); font-size: 15px; font-weight: 500;
-  padding: 8px 16px;
-  border: 1px solid var(--blue); border-radius: 999px;
-  background: #fff; color: var(--blue);
-  cursor: pointer; transition: background .2s, color .2s;
+.gallery-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 36px; }
+.gallery-filters label { font-family: var(--sans); font-size: 15px; font-weight: 500; color: var(--navy); text-transform: uppercase; letter-spacing: .06em; }
+.gal-select { position: relative; flex: 0 1 420px; min-width: 0; }
+.gal-select select {
+  appearance: none; -webkit-appearance: none;
+  width: 100%; padding: 12px 48px 12px 18px;
+  font-family: var(--sans); font-size: 16px; font-weight: 500; color: var(--blue);
+  background: #fff; border: 1.5px solid var(--blue); border-radius: 999px;
+  box-shadow: 0 2px 10px rgba(8, 19, 173, .08);
+  cursor: pointer; transition: background .2s, box-shadow .2s;
+  text-overflow: ellipsis;
 }
-.gallery-filters button:hover { background: var(--sky); }
-.gallery-filters button[aria-pressed="true"] { background: var(--blue); color: #fff; }
-.gallery-filters button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+.gal-select select:hover { background: var(--sky); }
+.gal-select select:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+.gal-select svg { position: absolute; right: 18px; top: 50%; width: 18px; height: 18px; margin-top: -9px; color: var(--blue); pointer-events: none; }
+@media (max-width: 600px) { .gal-select { flex-basis: 100%; } }
+.gallery-note { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; color: var(--navy); margin: -12px 0 24px; }
 .gallery figure { margin: 0; }
 .gallery button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .gallery img { width: 100%; aspect-ratio: 400 / 284; object-fit: cover; transition: opacity .2s; }
