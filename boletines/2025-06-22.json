@@ -1,0 +1,143 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Hechos 20:24",
+  "texto": "Pero de ninguna cosa hago caso, ni estimo preciosa mi vida para mí mismo, con tal que acabe mi carrera con gozo, y el ministerio que recibí del Señor Jesús, para dar testimonio del evangelio de la gracia de Dios."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Belén Sánchez",
+   "fecha": "6 de junio"
+  },
+  {
+   "nombre": "Hna Lucy Hernández",
+   "fecha": "21 de junio"
+  },
+  {
+   "nombre": "Hno Daniel Escarraga",
+   "fecha": "27 de junio"
+  }
+ ],
+ "lectura": {
+  "titulo": "Cantares 1 hasta Isaías 12",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Cantares: capítulo 1, capitulo 2, capitulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Cantares: capitulo 5, capitulo 6, capitulo 7 y capitulo 8"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Isaías: capítulo 1, capitulo 2, capitulo 3 y capitulo 4"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Isaías: capítulo 5, capitulo 6, capitulo 7 y capitulo 8"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Isaías: capítulo 9, capitulo 10, capitulo 11 y capitulo 12"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Isaías: capítulo 13, capitulo 14, capitulo 15 y capitulo 16"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Isaías: capitulo 17, capitulo 18, capitulo 19 y capitulo 20"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Servicio de Oración",
+   "texto": "Tenemos servicio de oración todos los jueves a las 7pm. Creemos en la importancia de la oración: “La oración eficaz del justo puede mucho.”- Santiago 5:16"
+  },
+  {
+   "titulo": "Reunión de Parejas",
+   "texto": "Se invita a todas las parejas a una reunión el próximo sábado 28 de junio a las 6pm aquí en la iglesia. ¡No falte!"
+  },
+  {
+   "titulo": "Conferencia de Familia",
+   "texto": "La Iglesia Templo Bautista de Dodge City, nos invita a su conferencia de Familia el jueves 10 de julio a las 6pm y termina sábado 12 a las 9am. Haga planes para asistir; será de bendición."
+  },
+  {
+   "titulo": "Escuela Bíblica de Vacaciones",
+   "texto": "Se invita a todos los niños de 4 a 12 años a nuestra escuelita Bíblica la cual comenzara el martes 15 de julio a las 7pm y continuara hasta el viernes 18 de julio. Nuestro tema es: “La armadura de Dios”. Si gusta servir a Dios en la escuelita Bíblica, favor de venir a una junta de planeación hoy después del servicio vespertino."
+  },
+  {
+   "titulo": "Dia Familiar",
+   "texto": "Les invitamos a pasar un día de campo como familia el sábado 19 de julio en el lago Afton. Estaremos en el lago desde las 8am. ¡Marque su calendario y no se lo pierda!"
+  },
+  {
+   "titulo": "Conferencia de jóvenes",
+   "texto": "Se aproxima la conferencia en Indiana para jóvenes. Aun se pueden anotar si no lo han hecho; favor de anotarse con el Pastor."
+  }
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oracion",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Viernes",
+   "items": [
+    {
+     "nombre": "Instituto Bíblico",
+     "hora": "6:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "8:30 a.m. y 11am"
+    }
+   ]
+  }
+ ],
+ "notas": [
+  "Favor de poner en silencio su teléfono."
+ ]
+}

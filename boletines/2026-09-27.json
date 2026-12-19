@@ -1,0 +1,159 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Efesios 6:11",
+  "texto": "Vestíos de toda la armadura de Dios, para que podáis estar firmes contra las asenchanzas del diablo."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Victor Ortiz",
+   "fecha": "8 de septiembre"
+  },
+  {
+   "nombre": "Hno Jesus Hernandez",
+   "fecha": "9 de septiembre"
+  },
+  {
+   "nombre": "Abigail Wilson",
+   "fecha": "12 de septiembre"
+  },
+  {
+   "nombre": "Hna Sarai Ortiz-Murillo",
+   "fecha": "20 de septiembre"
+  },
+  {
+   "nombre": "Hna Isela Wilson",
+   "fecha": "20 de septiembre"
+  },
+  {
+   "nombre": "Raquel Gamez",
+   "fecha": "23 de septiembre"
+  },
+  {
+   "nombre": "Hna Ada Holguin",
+   "fecha": "25 de septiembre"
+  },
+  {
+   "nombre": "Hna Andrea Covarrubias",
+   "fecha": "25 de septiembre"
+  },
+  {
+   "nombre": "Alexier Ortiz",
+   "fecha": "27 de septiembre"
+  },
+  {
+   "nombre": "Angel Ortiz Jr",
+   "fecha": "29 de septiembre"
+  },
+  {
+   "nombre": "Santiago Escarraga",
+   "fecha": "30 de septiembre"
+  }
+ ],
+ "lectura": {
+  "titulo": "Lucas 17",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Lucas: capítulo 17, capitulo 18, capitulo 19 y capítulo 20"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Lucas: capítulo 21, capítulo 22, capítulo 23 y capítulo 24"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Juan: capítulo 1, capítulo 2, capitulo 3 y capitulo 4"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Juan: capítulo 5, capitulo 6, capitulo 7 y capitulo 8"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Juan: capítulo 9, capitulo 10, capitulo 11 y capitulo 12"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Juan: capítulo 13, capítulo 14 y capitulo 15"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Juan: capítulo 16, capitulo 17 y capitulo 18"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Conferencia de Damas",
+   "texto": "¡Llego la fecha de la conferencia de damas anual! Comenzara este viernes 2 a las 6:30pm y sábado 3 de octubre a las 10am. El costo es de $15 por persona. Habrá clases para jovencitas y adultas. Favor de anotarse hoy mismo con la hna Lucy. No falte, será de bendición a su vida."
+  },
+  {
+   "titulo": "Servicio de Inauguración",
+   "texto": "Por la gracia y misericordia de Dios, nuestra iglesia se prepara para la inauguración del nuevo edificio para el jueves 12 de noviembre a las 7pm. Queremos tener algo especial y dedicar el edificio a Dios con toda la iglesia ese día. ¡Marque la fecha en su calendario y no falte! Si usted puede ayudar en la limpieza y/o remodelación del edificio, será de bendición no solo a la iglesia sino a usted mismo. Dedique un tiempo para esta labor, recuerde que es para Dios y el edificio será para uso de TODA la iglesia. Mateo 9:37"
+  },
+  {
+   "titulo": "Conferencia de Fundamentos",
+   "texto": "Nuestra iglesia tendrá su primera conferencia de fundamentos el viernes 13 a las 6:30pm y sábado 14 de noviembre a las 10am. Tendremos predicadores invitados. Haga planes para asistir y no faltar."
+  },
+  {
+   "titulo": "Junta de Mesa Directiva",
+   "texto": "Hoy después del servicio vespertino habrá junta de mesa directiva. Si usted es parte de la mesa directiva (de damas y parejas) favor de estar presente en la junta."
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Mesa Directiva"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

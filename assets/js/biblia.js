@@ -57,7 +57,7 @@
       (t ? '<div class="bib-today"><p class="bib-kicker">Lectura de hoy · ' + esc(DIAS7[t.i]) + ' ' + t.day.getDate() + ' de ' + esc(P.MESES[t.day.getMonth()]) + '</p>' +
         '<div class="bib-chips big">' + t.chs.map(chip).join('') + '</div></div>' : '') +
       '<div class="bib-week-head"><h2>Lectura bíblica de la semana</h2><p>' + esc(range) +
-      (d.boletin ? ' · <a href="' + esc(P.imageUrl(d.boletin)) + '" target="_blank" rel="noopener">Ver el boletín</a>' : '') + '</p></div>' +
+      (d.boletin ? ' · <a href="' + esc(P.imageUrl('boletines-semanales/boletin/?f=' + d.boletin.replace(/^.*\//, '').replace(/\.pdf$/, ''))) + '">Ver el boletín</a>' : '') + '</p></div>' +
       '<ol class="bib-days">' + rows.map(function (r) {
         return '<li class="' + (r.isToday ? 'today' : '') + (r.day < today ? ' past' : '') + '">' +
           '<span class="bib-day"><strong>' + esc(DIAS7[r.i]) + '</strong> ' + r.day.getDate() + ' de ' + esc(P.MESES[r.day.getMonth()]) + (r.isToday ? ' <em>Hoy</em>' : '') + '</span>' +

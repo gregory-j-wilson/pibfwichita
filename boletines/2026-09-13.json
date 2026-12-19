@@ -1,0 +1,159 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "2 Crónicas 7:14",
+  "texto": "Si se humillare mi pueblo, sobre el cual mi nombre es invocado, y oraren, y buscaren mi rostro, y se convirtieren de sus malos caminos, entonces Yo oire desde los cielos y perdonare sus pecados y sanare su tierra."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Victor Ortiz",
+   "fecha": "8 de septiembre"
+  },
+  {
+   "nombre": "Hno Jesus Hernandez",
+   "fecha": "9 de septiembre"
+  },
+  {
+   "nombre": "Abigail Wilson",
+   "fecha": "12 de septiembre"
+  },
+  {
+   "nombre": "Hna Sarai Ortiz-Murillo",
+   "fecha": "20 de septiembre"
+  },
+  {
+   "nombre": "Hna Isela Wilson",
+   "fecha": "20 de septiembre"
+  },
+  {
+   "nombre": "Raquel Gamez",
+   "fecha": "23 de septiembre"
+  },
+  {
+   "nombre": "Hna Ada Holguin",
+   "fecha": "25 de septiembre"
+  },
+  {
+   "nombre": "Hna Andrea Covarrubias",
+   "fecha": "25 de septiembre"
+  },
+  {
+   "nombre": "Angel Ortiz Jr",
+   "fecha": "29 de septiembre"
+  },
+  {
+   "nombre": "Santiago Escarraga",
+   "fecha": "30 de septiembre"
+  },
+  {
+   "nombre": "Alexier Ortiz",
+   "fecha": "30 de septiembre"
+  }
+ ],
+ "lectura": {
+  "titulo": "Mateo 5 hasta Marcos 4",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Mateo capítulo 5, capitulo 6, capitulo 7 y capítulo 8"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Mateo: capítulo 9, capítulo 10, capítulo 11 y capítulo 12"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Mateo: capítulo 13, capítulo 14, capitulo 15 y capitulo 16"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Mateo: capítulo 17, capitulo 18, capitulo 19 y capitulo 20"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Mateo: capítulo 21, capitulo 22, capitulo 23 y capitulo 24"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Mateo: capítulo 25, capítulo 26, capítulo 27 y capitulo 28"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Marcos: capítulo 1, capitulo 2, capitulo 3 y capitulo 4"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Clases de jovencitas",
+   "texto": "Hemos comenzado los miércoles las clases para las jovencitas de 11 a 18 años a las 7pm. Traiga a su joven a aprender de la palabra de Dios."
+  },
+  {
+   "titulo": "Conferencia de Damas",
+   "texto": "Se acerca nuestra conferencia de damas anual el viernes 2 a las 6:30pm y sábado 3 de octubre a las 10am. El tema este año es “Maestras del bien”. El costo es de $15 por persona. Favor de anotarse lo más pronto posible."
+  },
+  {
+   "titulo": "Conferencia de Fundamentos",
+   "texto": "Nuestra iglesia tendrá su primera conferencia de fundamentos el viernes 6 a las 7pm y sábado 7 de noviembre a las 10am. Tendremos predicadores invitados. Haga planes para asistir y no faltar."
+  },
+  {
+   "titulo": "Junta de Mesa Directiva",
+   "texto": "Hoy después del servicio vespertino habrá junta de mesa directiva. Si usted es parte de la mesa directiva (de damas y parejas) favor de estar presente en la junta."
+  }
+ ],
+ "notas": [
+  "Hoy no habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Fam. Gamez y Fam. Orellana"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

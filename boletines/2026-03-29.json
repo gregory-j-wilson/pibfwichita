@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Romanos 15:5",
+  "texto": "Pero el Dios de la paciencia y de la consolación os dé entre vosotros un mismo sentir según Cristo Jesús."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Miguel Perez",
+   "fecha": "19 de Marzo"
+  },
+  {
+   "nombre": "Hno Rodolfo Moya",
+   "fecha": "24 de Marzo"
+  },
+  {
+   "nombre": "Hna Ruth Orellana",
+   "fecha": "1 de abril"
+  },
+  {
+   "nombre": "Tahily Wilson",
+   "fecha": "2 de abril"
+  }
+ ],
+ "lectura": {
+  "titulo": "2 Reyes 21 hasta 1 Crónicas 20",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "2 Reyes: capítulo 21, capítulo 22 y capítulo 23"
+   },
+   {
+    "dia": "Martes",
+    "texto": "2 Reyes: capítulo 24 y capítulo 25"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "1 Crónicas: capítulo 1, capítulo 2, capítulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "1 Crónicas: capítulo 5, capítulo 6, capítulo 7 y capítulo 8"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "1 Crónicas: capítulo 9, capítulo 10, capítulo 11 y capítulo 12"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "1 Crónicas: capítulo 13, capítulo 14, capítulo 15 y capítulo 16"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "1 Crónicas: capítulo 17, capítulo 18, capítulo 19 y capítulo 20"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Servicio de Resurrección",
+   "texto": "El próximo domingo 5 de abril estaremos celebrando como iglesia la resurrección de nuestro Señor Jesucristo. No se pierda este servicio especial. Después del servicio habrá una comida de traje para convivir como iglesia. Anótese con la hna Andrea para la comida."
+  },
+  {
+   "titulo": "Reunión de Jóvenes",
+   "texto": "Los jóvenes tendrán su próxima reunión el sábado 11 de abril a las 3pm. Marque su calendario y no falte, será de edificación a su vida espiritual."
+  },
+  {
+   "titulo": "Conferencia de Aniversario",
+   "texto": "La Iglesia Templo Bautista de Dodge City, nos invita a celebrar con ellos su aniversario el sábado 18 de abril a las 9am. Haga planes para asistir y apoyar a nuestros hermanos en su celebración."
+  }
+ ],
+ "notas": [
+  "Clases para maestros, hoy domingo a las 4pm. Práctica del coro, hoy domingo a las 4:30pm no falte y llegue a tiempo.",
+  "Limpieza esta semana: Familia Vazquez y Familia Garza"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

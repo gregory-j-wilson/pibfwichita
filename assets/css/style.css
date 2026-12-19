@@ -905,3 +905,55 @@ fieldset.field { border: 0; margin: 0 0 22px; padding: 0; }
   .beliefs .hero-img { width: 100%; }
   .lightbox { padding: 50px 8px; }
 }
+
+/* Boletín (text version of a weekly bulletin) */
+.bol { max-width: 1000px; margin: 0 auto; color: #444; font-family: var(--body); }
+.bol-loading, .bol-none { text-align: center; font-size: 17px; padding: 40px 0; }
+.bol-head { text-align: center; margin-bottom: 28px; }
+.bol-kicker { margin: 0 0 8px; font-family: var(--sans); font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.bol-kicker a { color: var(--red); text-decoration: none; }
+.bol-kicker a:hover { text-decoration: underline; }
+.bol-head h1 { font-size: clamp(28px, 4.4vw, 40px); margin: 0 0 12px; color: var(--navy); }
+.bol-welcome { max-width: 620px; margin: 0 auto; font-family: var(--serif); font-style: italic; font-size: 20px; line-height: 1.45; color: #555; }
+.bol-highlight { text-align: center; font-family: var(--sans); font-weight: 700; font-size: 22px; color: var(--red); margin: 0 0 20px; }
+.bol-verse { margin: 0 auto 34px; max-width: 760px; padding: 26px 30px; border-radius: 16px; background: linear-gradient(135deg, var(--navy), var(--blue)); color: #fff; text-align: center; box-shadow: 0 10px 30px rgba(0, 0, 73, .18); }
+.bol-verse blockquote { margin: 0; font-family: var(--serif); font-size: clamp(19px, 2.4vw, 24px); line-height: 1.45; }
+.bol-verse figcaption { margin-top: 12px; font-family: var(--sans); font-weight: 700; letter-spacing: .04em; }
+.bol-verse figcaption a { color: #f6c21c; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.bol-verse figcaption svg { width: 14px; height: 14px; }
+.bol-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; align-items: start; }
+.bol-col { display: grid; gap: 24px; min-width: 0; }
+.bol-card { background: #fff; border: 1px solid rgba(0, 0, 73, .1); border-radius: 16px; padding: 22px 24px; box-shadow: 0 4px 18px rgba(0, 0, 73, .06); }
+.bol-card > h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 20px; color: var(--navy); }
+.bol-card > h2 svg { width: 22px; height: 22px; color: var(--red); flex: none; }
+.bol-card h3 { margin: 0 0 4px; font-size: 17px; color: var(--blue); }
+.bol-ann + .bol-ann { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(0, 0, 73, .08); }
+.bol-ann p { margin: 0; line-height: 1.6; font-size: 16px; }
+.bol-card-notes { background: #fffaf0; border-color: rgba(246, 194, 28, .45); }
+.bol-notes { margin: 0; padding-left: 20px; line-height: 1.55; }
+.bol-notes li + li { margin-top: 8px; }
+.bol-sub { margin: -6px 0 12px; font-weight: 600; color: #555; }
+.bol-read { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.bol-read li { display: grid; grid-template-columns: 92px 1fr; gap: 10px; align-items: center; }
+.bol-read strong { color: var(--navy); font-size: 15px; }
+.bol-bdays, .bol-acts { list-style: none; margin: 0; padding: 0; }
+.bol-bdays li, .bol-acts li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px dashed rgba(0, 0, 73, .14); }
+.bol-bdays li:last-child, .bol-acts li:last-child { border-bottom: 0; }
+.bol-bdays li span:last-child, .bol-acts li span:last-child { color: var(--red); font-weight: 600; white-space: nowrap; }
+.bol-acts + h3 { margin-top: 12px; }
+.bol-pdf { text-align: center; margin: 36px 0 18px; }
+.bol-nav { display: flex; justify-content: space-between; gap: 12px; padding-top: 16px; border-top: 1px solid rgba(0, 0, 73, .1); font-family: var(--sans); font-weight: 600; }
+.bol-nav a { text-decoration: none; color: var(--blue); }
+.bol-nav a:hover { text-decoration: underline; }
+@media (max-width: 800px) {
+  .bol-grid { grid-template-columns: 1fr; }
+  .bol-card { padding: 18px; }
+  .bol-verse { padding: 22px 18px; }
+  .bol-read li { grid-template-columns: 1fr; gap: 4px; }
+}
+@media print {
+  .site-header, .site-footer, .bol-nav, .bol-pdf, .aviso-bell { display: none !important; }
+  .bol-card { box-shadow: none; break-inside: avoid; }
+}
+.bol-pdf .btn { background: var(--navy); color: #fff; border-color: var(--navy); border-radius: 999px; padding: .55em 1.3em; font-size: 18px; }
+.bol-pdf .btn:hover { background: var(--blue); border-color: var(--blue); }

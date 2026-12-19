@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Lucas 24:5 y 6",
+  "texto": "Y como tuvieron temor, y bajaron el rostro a tierra, les dijeron: “¿Por qué buscáis entre los muertos al que vive? No está aquí, sino que ha resucitado…."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Ruth Orellana",
+   "fecha": "1 de abril"
+  },
+  {
+   "nombre": "Tahily Wilson",
+   "fecha": "2 de abril"
+  },
+  {
+   "nombre": "Erick Alvarado",
+   "fecha": "19 de abril"
+  },
+  {
+   "nombre": "Hna Mary Vazquez",
+   "fecha": "20 de abril"
+  }
+ ],
+ "lectura": {
+  "titulo": "1 Crónicas 21 hasta 2 Cronicas 16",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "1 Cronicas: capítulo 21, capítulo 22 y capítulo 23"
+   },
+   {
+    "dia": "Martes",
+    "texto": "1 Cronicas: capítulo 24,capítulo 25 y capitulo 26"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "1 Crónicas: capítulo 27, capítulo 28 y capítulo 29"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "2 Crónicas: capítulo 1, capítulo 2, capítulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "2 Crónicas: capítulo 5, capítulo 6, capítulo 7 y capítulo 8"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "2 Crónicas: capítulo 9, capítulo 10, capítulo 11 y capítulo 12"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "2 Crónicas: capítulo 13, capítulo 14, capítulo 15 y capítulo 16"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Reunión de Jóvenes",
+   "texto": "Los jóvenes tendrán su próxima reunión el sábado 11 de abril a las 3pm. Marque su calendario y no falte, será de edificación a su vida espiritual."
+  },
+  {
+   "titulo": "Conferencia de Aniversario",
+   "texto": "La Iglesia Templo Bautista de Dodge City, nos invita a celebrar con ellos su aniversario el sábado 18 de abril a las 9am. Haga planes para asistir y apoyar a nuestros hermanos en su celebración."
+  },
+  {
+   "titulo": "Desayuno para Varones",
+   "texto": "Se invita a todos los varones a un delicioso desayuno el sábado 2 de mayo a las 9am. Tendrán un buen tiempo de meditación en la Palabra de Dios y después un rico desayuno. El costo es de $5 por persona. Favor de anotarse con el hno Pablo. No se lo pierda!"
+  }
+ ],
+ "notas": [
+  "Hoy no habrá clases para maestros. Hoy no habrá práctica del coro. Hoy no habrá servicio vespertino, disfrute la tarde con su familia.",
+  "Limpieza esta semana: Familia Vazquez y Familia Garza"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

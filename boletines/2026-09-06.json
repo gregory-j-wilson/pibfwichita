@@ -1,0 +1,167 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Proverbios 1:7",
+  "texto": "El principio de la sabiduria es el temor de Jehova; los insensatos desprecian la sabiduria y la enseñanza."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Victor Ortiz",
+   "fecha": "8 de septiembre"
+  },
+  {
+   "nombre": "Hno Jesus Hernandez",
+   "fecha": "9 de septiembre"
+  },
+  {
+   "nombre": "Abigail Wilson",
+   "fecha": "12 de septiembre"
+  },
+  {
+   "nombre": "Hna Sarai Ortiz-Murillo",
+   "fecha": "20 de septiembre"
+  },
+  {
+   "nombre": "Hna Isela Wilson",
+   "fecha": "20 de septiembre"
+  },
+  {
+   "nombre": "Raquel Gamez",
+   "fecha": "23 de septiembre"
+  },
+  {
+   "nombre": "Hna Ada Holguin",
+   "fecha": "25 de septiembre"
+  },
+  {
+   "nombre": "Hna Andrea Covarrubias",
+   "fecha": "25 de septiembre"
+  },
+  {
+   "nombre": "Angel Ortiz Jr",
+   "fecha": "29 de septiembre"
+  },
+  {
+   "nombre": "Santiago Escarraga",
+   "fecha": "30 de septiembre"
+  },
+  {
+   "nombre": "Alexier Ortiz",
+   "fecha": "30 de septiembre"
+  }
+ ],
+ "lectura": {
+  "titulo": "Hageo 1 hasta Mateo 4",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Hageo: capítulo 1 y capítulo 2"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Zacarias: capítulo 1, capítulo 2, capítulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Zacarias: capítulo 5, capítulo 6, capitulo 7, capitulo 8"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Zacarias: capítulo 9, capitulo 10, capitulo 11 y capitulo 12"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Zacarias: capítulo 13, capitulo 14"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Malaquias: capítulo 1, capítulo 2, capítulo 3 y capitulo 4"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Mateo: capítulo 1, capitulo 2, capitulo 3 y capitulo 4"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Dia Cultural",
+   "texto": "Se acerca nuestro día de cultural el próximo domingo 13 de septiembre. Recuerde usar su traje típico de su país y traer comida típica de su país. ¡No se lo pierda!"
+  },
+  {
+   "titulo": "Clases de jovencitas",
+   "texto": "Este próximo miércoles comienzan las clases para las jovencitas de 11 años a 18 a las 7pm. Traiga a su joven a aprender de la palabra de Dios."
+  },
+  {
+   "titulo": "Reunión de Jóvenes",
+   "texto": "Los jóvenes tendrán una reunión este próximo sábado a las 4:30pm. Traiga a su joven a pasar un buen tiempo aprendiendo la palabra de Dios."
+  },
+  {
+   "titulo": "Conferencia de Damas",
+   "texto": "Se acerca nuestra conferencia de damas anual el viernes 2 y sábado 3 de octubre. El tema este año es “Maestras del bien”. El costo es de $15 por persona."
+  },
+  {
+   "titulo": "Conferencia de Fundamentos",
+   "texto": "Nuestra iglesia tendrá su primera conferencia de fundamentos el viernes 6 y sábado 7 de noviembre. Mas detalles en los siguientes boletines."
+  },
+  {
+   "titulo": "Junta de Mesa Directiva",
+   "texto": "El próximo domingo después del servicio vespertino habrá junta de mesa directiva."
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Fam. Hernandez y Fam. Ortiz"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Salmos 42:11",
+  "texto": "¿Por qué te abates, oh alma mía, y por qué te turbas dentro de mí? Espera en Dios; porque aún he de alabarle, salvación mía y Dios mío."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Fabian Matute",
+   "fecha": "06 de Junio"
+  },
+  {
+   "nombre": "Belen Sánchez",
+   "fecha": "06 de junio"
+  },
+  {
+   "nombre": "Jabes",
+   "fecha": "11 de junio"
+  },
+  {
+   "nombre": "Hna Lucy Hernandez",
+   "fecha": "21 de junio"
+  },
+  {
+   "nombre": "Kailani Mejia",
+   "fecha": "24 de junio"
+  },
+  {
+   "nombre": "Hno Daniel Escarraga",
+   "fecha": "27 de junio"
+  }
+ ],
+ "lectura": {
+  "titulo": "Salmos 117 hasta 140",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Salmos: capítulo 117, capítulo 118,"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Salmos: capítulo 119, capítulo 120"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Salmos: capítulo 121, capítulo 122, 123 y 124"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Salmos: capítulo 125, capítulo 126, 127 y capítulo 128"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Salmos: capítulo 129, capítulo 130, 131 y capítulo 132"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Salmos: capítulo 133, capítulo 134, 135 y capitulo 136"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Salmos: capítulo 137, capítulo 138, 139 y capitulo 140"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Reunión de Jóvenes",
+   "texto": "La siguiente reunión de jóvenes es este próximo sábado 13 de Junio a las 3pm. Anime a su joven a participar en esta actividad, estarán yendo al parque a jugar deportes."
+  },
+  {
+   "titulo": "Conferencia de Familia",
+   "texto": "La Iglesia Templo Bautista nos invita a ser parte de su conferencia de familia el jueves 16 de julio al sábado 18. Será de bendición; anótese con el Pastor para asistir."
+  },
+  {
+   "titulo": "Escuelita Bíblica de Verano",
+   "texto": "Se acerca la fecha de nuestra escuelita anual para todos los niños de 4 a 12 años. La fecha este año es Julio 22 al 24. Nuestro tema es “Pescadores de Hombres”. Invite a todos los niños que conozca a venir y conocer de Cristo."
+  },
+  {
+   "titulo": "Conferencia de Jóvenes",
+   "texto": "Todos los jóvenes de 11 años en adelante están invitados a una conferencia juvenil del 4 al 6 de agosto en Oklahoma City. El costo es de $200 por joven. Los jóvenes estarán vendiendo comidas o bocadillos después del servicio el próximo domingo, para recaudar fondos para su conferencia."
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm. Habrá una junta para todos los padres de los jóvenes hoy después del servicio de la tarde.",
+  "Limpieza esta semana: Familia Vazquez, Garza y Brewer"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

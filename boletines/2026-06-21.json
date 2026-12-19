@@ -1,0 +1,135 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Salmos 127:3-5",
+  "texto": "He aquí, herencia de Jehová son los hijos; cosa de estima el fruto del vientre. Como saetas en mano del valiente, así son los hijos habidos en la juventud. Bienaventurado el hombre que llenó su aljaba de ellos; no será avergonzado cuando hablare con los enemigos en la puerta."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Belen Sánchez",
+   "fecha": "06 de junio"
+  },
+  {
+   "nombre": "Jabes",
+   "fecha": "11 de junio"
+  },
+  {
+   "nombre": "Hna Lucy Hernandez",
+   "fecha": "21 de junio"
+  },
+  {
+   "nombre": "Kailani Mejia",
+   "fecha": "24 de junio"
+  },
+  {
+   "nombre": "Hno Daniel Escarraga",
+   "fecha": "27 de junio"
+  }
+ ],
+ "lectura": {
+  "titulo": "Proverbios 21 hasta Cantares 4",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Proverbios: capítulo 21, capitulo 22, capitulo 23 y capítulo 24"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Proverbios: capítulo 25, capitulo 26, capitulo 27 y capítulo 28"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Proverbios: capítulo 29, capítulo 30 y capitulo 31"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Eclesiastes: capítulo 1, capítulo 2, capitulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Eclesiastes: capítulo 5, capítulo 6, capitulo 7 y capítulo 8"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Eclesiastes: capítulo 9, capítulo 10, capitulo 11 y capitulo 12"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Cantares: capítulo 1, capítulo 2, capitulo 3 y capitulo 4"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Graduación",
+   "texto": "Acompáñenos a celebrar nuestra primera graduación de niños de guardería el próximo domingo 28 de Junio. Será algo especial para la iglesia."
+  },
+  {
+   "titulo": "Conferencia de Familia",
+   "texto": "La Iglesia Templo Bautista nos invita a ser parte de su conferencia de familia el jueves 16 de julio al sábado 18. Será de bendición; anótese con el Pastor para asistir."
+  },
+  {
+   "titulo": "Escuelita Bíblica de Verano",
+   "texto": "Se acerca la fecha de nuestra escuelita anual para todos los niños de 4 a 12 años. La fecha este año es Julio 22 al 24. Nuestro tema es “Pescadores de Hombres”. Invite a todos los niños que conozca a venir y conocer de Cristo. Si gusta cooperar para los gastos de la escuelita, favor de anotarse con Hno Pablo."
+  },
+  {
+   "titulo": "Conferencia de Jóvenes",
+   "texto": "Todos los jóvenes de 11 años en adelante están invitados a una conferencia juvenil del 4 al 6 de agosto en Oklahoma City. El costo es de $200 por joven, pero necesita dar un depósito de $30 lo más pronto posible. Los jóvenes estarán vendiendo comidas o bocadillos después del servicio los domingos durante el mes de julio. Esto es para recaudar fondos para su conferencia."
+  }
+ ],
+ "notas": [
+  "Hoy no habrá práctica del coro a las 4:30pm. Hoy no habrá servicio vespertino.",
+  "Limpieza esta semana: Familia Gamez y Familia Orellana"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

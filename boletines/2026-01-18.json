@@ -1,0 +1,135 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Hebreos 12:1",
+  "texto": "Por tanto, nosotros también, teniendo en derredor nuestro tan grande nube de testigos, despojémonos de todo peso y del pecado que nos asedia, y corramos con paciencia la carrera que tenemos por delante."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Gaby Ortiz-Vargas",
+   "fecha": "7 de enero"
+  },
+  {
+   "nombre": "Hna Aurora Garza",
+   "fecha": "8 de enero"
+  },
+  {
+   "nombre": "Hno Jesus Hernandez Jr",
+   "fecha": "23 de enero"
+  },
+  {
+   "nombre": "Hno Jareth Hernandez",
+   "fecha": "29 de enero"
+  },
+  {
+   "nombre": "Hno Homero Ortega",
+   "fecha": "31 de enero"
+  }
+ ],
+ "lectura": {
+  "titulo": "Éxodo 21 hasta Levítico 8",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Éxodo: capítulo 21, capitulo 22, capitulo 23 y capitulo 24"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Éxodo: capitulo 25, capitulo 26, capitulo 27 y capitulo 28"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Éxodo: capitulo 29, capitulo 30, capitulo 31 y capitulo 32"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Éxodo: capitulo 33, capitulo 34, capitulo 35 y capitulo 36"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Éxodo: capitulo 37, capitulo 38, capitulo 39 y capitulo 40"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Levítico: capitulo 1, capitulo 2, capitulo 3 y capitulo 4"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Levítico: capitulo 5, capitulo 6, capitulo 7 y capitulo 8"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Clases de Evangelismo",
+   "texto": "Hemos comenzado las clases de cómo ganar almas los sábados a las 10:30am. Si usted gusta aprender cómo llevar a otros a los pies de Cristo, venga los sábados a las 10:30am. Después de las clases, saldremos a las calles a compartir el evangelio de Cristo."
+  },
+  {
+   "titulo": "Programa de Damas",
+   "texto": "Se invita a todas las damas a nuestro primer programa del año el sábado 7 de febrero a las 5pm. Habrá algo muy especial y tendremos el descubrimiento de la Amiga Secreta. ¡No se lo pierda!"
+  },
+  {
+   "titulo": "Banquete de Parejas",
+   "texto": "Aparte en su calendario la fecha para nuestro banquete anual de parejas el sábado 14 de febrero a las 6pm. El costo es de $60 por pareja. Favor de anotarse con el hno Jesus Hernandez."
+  },
+  {
+   "titulo": "Banquete de Jóvenes",
+   "texto": "Se invita a todos los jóvenes de 11 años en adelante a un banquete especial el sábado 21 de febrero a las 3pm. No se lo pierda. ¡Será de bendición!"
+  }
+ ],
+ "notas": [
+  "La mesa directiva tiene junta hoy a las 4:30pm. La práctica del coro comenzará el próximo domingo a las 4:30pm. Las clases para maestros comienzan el domingo 8 de febrero a las 4pm.",
+  "Limpieza esta semana: Fam. Vázquez y Fam. Garza"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

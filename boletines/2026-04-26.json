@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "1 Reyes 8:61",
+  "texto": "Sea, pues, perfecto vuestro corazón para con Jehová nuestro Dios, andando en sus estatutos y guardando sus mandamientos, como en el día de hoy."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Ruth Orellana",
+   "fecha": "1 de abril"
+  },
+  {
+   "nombre": "Tahily Wilson",
+   "fecha": "2 de abril"
+  },
+  {
+   "nombre": "Erick Alvarado",
+   "fecha": "19 de abril"
+  },
+  {
+   "nombre": "Hna Mary Vazquez",
+   "fecha": "20 de abril"
+  }
+ ],
+ "lectura": {
+  "titulo": "Ester 5 hasta Job 18",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Ester: capítulo 5, capítulo 6 y capítulo 7"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Ester: capítulo 8, capítulo 9 y capítulo 10"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Job: capítulo 1, capítulo 2, capítulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Job: capítulo 5, capítulo 6 y capítulo 7"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Job: capítulo 8, capítulo 9 y capítulo 10"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Job: capítulo 11, capítulo 12, capítulo 13 y capítulo 14"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Job: capítulo 15, capítulo 16, capítulo 17 y capítulo 18"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Desayuno para Varones",
+   "texto": "Se invita a todos los varones a un delicioso desayuno el próximo sábado 2 de mayo a las 9am. Tendrán un buen tiempo de meditación en la Palabra de Dios y después un rico desayuno. El costo es de $5 por persona. Favor de anotarse con el hno Pablo. ¡No se lo pierda!"
+  },
+  {
+   "titulo": "Día de las Madres",
+   "texto": "El domingo 10 de mayo estaremos celebrando a todas las mamás en nuestro servicio vespertino. Habrá algo especial para cada mamá que esté presente. Tambien tendremos una rica comida después del servicio."
+  },
+  {
+   "titulo": "Retiro de Parejas",
+   "texto": "La Iglesia Templo Bautista invita a las parejas de nuestra iglesia a ser parte de su retiro en Branson, Missouri del jueves 4 al sábado 6 de junio. El costo es de $450 por pareja. Es una buena oportunidad para pasar un buen tiempo con su cónyuge y aprender qué quiere Dios con su matrimonio. Si desea asistir o quiere más información, favor de hablar con el Pastor hoy mismo."
+  }
+ ],
+ "notas": [
+  "Clases para maestros hoy a las 4:00pm. Práctica del coro hoy a las 4:30pm.",
+  "Limpieza esta semana: Familia Gamez y Familia Orellana"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Colosenses 3:2",
+  "texto": "Poned la mira en las cosas de arriba, no en las de la tierra."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Jabes",
+   "fecha": "11 de junio"
+  },
+  {
+   "nombre": "Hna Lucy Hernandez",
+   "fecha": "21 de junio"
+  },
+  {
+   "nombre": "Kailani Mejia",
+   "fecha": "24 de junio"
+  },
+  {
+   "nombre": "Hno Daniel Escarraga",
+   "fecha": "27 de junio"
+  }
+ ],
+ "lectura": {
+  "titulo": "Cantares 5 hasta Isaías 24",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Cantares: capítulo 5, capítulo 6, capítulo 7 y capítulo 8"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Isaías: capítulo 1, capítulo 2, capítulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Isaías: capítulo 5, capítulo 6, capítulo 7 y capítulo 8"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Isaías: capítulo 9, capítulo 10, capítulo 11 y capítulo 12"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Isaías: capítulo 13, capítulo 14, capítulo 15 y capítulo 16"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Isaías: capítulo 17, capítulo 18, capítulo 19 y capítulo 20"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Isaías: capítulo 21, capítulo 22, capítulo 23 y capítulo 24"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Conferencia de Familia",
+   "texto": "La Iglesia Templo Bautista nos invita a ser parte de su conferencia de familia el jueves 16 de julio a las 6pm hasta sábado 18. Será de bendición; anótese con el Pastor para asistir y para hacer reservación de hotel."
+  },
+  {
+   "titulo": "Escuelita Bíblica de Verano",
+   "texto": "Se acerca la fecha de nuestra escuelita anual para todos los niños de 4 a 12 años. La fecha este año es Julio 22 al 24 de 6:30pm-8:30pm. Nuestro tema es “Pescadores de Hombres”. Invite a todos los niños que conozca a venir y conocer de Cristo. Si gusta cooperar para los gastos de la escuelita, favor de anotarse con Hno Pablo."
+  },
+  {
+   "titulo": "Conferencia de Jóvenes",
+   "texto": "Todos los jóvenes de 11 años en adelante están invitados a una conferencia juvenil del 4 al 6 de agosto en Oklahoma City. El costo es de $200 por joven, pero necesita dar un depósito de $30 lo más pronto posible. Los jóvenes estarán vendiendo comidas o bocadillos después del servicio los domingos durante el mes de julio. Esto es para recaudar fondos para su conferencia."
+  },
+  {
+   "titulo": "Coro Infantil",
+   "texto": "Nuestra iglesia estará comenzando un coro infantil para todos los niños de 5 a 11 años. Más detalles en los próximos boletines."
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Familia Pastoral y Familia Holguin"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

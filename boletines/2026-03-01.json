@@ -1,0 +1,131 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Romanos 5:8",
+  "texto": "Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros"
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Alicia Salinas",
+   "fecha": "10 de Marzo"
+  },
+  {
+   "nombre": "Gael Orellana",
+   "fecha": "10 de Marzo"
+  },
+  {
+   "nombre": "Hno Miguel Perez",
+   "fecha": "19 de Marzo"
+  },
+  {
+   "nombre": "Hno Rodolfo Moya",
+   "fecha": "24 de Marzo"
+  }
+ ],
+ "lectura": {
+  "titulo": "Jueces 17 hasta 1 Samuel 16",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Jueces: capítulo 17, capítulo 18 y capítulo 19"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Jueces: capítulo 20 y capítulo 21"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Rut: capítulo 1, capítulo 2, capítulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "1 Samuel: capítulo 1, capítulo 2, capítulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "1 Samuel: capítulo 5, capítulo 6, capítulo 7 y capítulo 8"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "1 Samuel: capítulo 9, capítulo 10, capítulo 11 y capítulo 12"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "1 Samuel: capítulo 13, capítulo 14, capítulo 15 y capítulo 16"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Conferencia de Aniversario",
+   "texto": "No se pierda la celebración de nuestro Octavo aniversario como iglesia. Para celebrar, tendremos una conferencia el próximo sábado 7 de marzo a las 10am y domingo 8 a las 10am. Será de bendición para usted y su familia. Es una gran celebración para nuestra iglesia, ¡no falte!"
+  },
+  {
+   "titulo": "Reunión de Jóvenes",
+   "texto": "Se invita a todos los jóvenes de 11 años en adelante a su reunión mensual el sábado 14 de marzo a las 4pm. Tendrán un buen tiempo de compañerismo y enseñanza bíblica."
+  },
+  {
+   "titulo": "Conferencia de Familia",
+   "texto": "La Iglesia Bautista de Lewisville, Texas, con el pastor Danny Ortiz, nos invita a su conferencia anual de la familia el jueves 19 de marzo a las 7pm hasta sábado 21 a las 10am. Si gustan asistir, favor de anotarse con el Pastor."
+  },
+  {
+   "titulo": "Reunión de Parejas",
+   "texto": "Marque sus calendarios para la siguiente reunión de parejas el sábado 28 de marzo a las 6pm. Será aquí en la iglesia, no se lo pierda."
+  }
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ],
+ "notas": [
+  "Las clases para maestros hoy a las 4pm. La práctica del coro hoy a las 4:30pm. Junta de mesa directiva hoy después del servicio vespertino.",
+  "Limpieza esta semana: Mesa Directiva"
+ ]
+}

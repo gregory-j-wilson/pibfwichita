@@ -252,7 +252,10 @@
     PIBF.loadData('boletines.json').then(function (list) {
       if (!list || !list.length) return;
       var latest = list[0];
-      bulletinCard.href = PIBF.imageUrl(latest.archivo);
+      // Each bulletin opens its text version (boletin/?f=fecha), with the PDF at the bottom
+      var view = function (x) { return 'boletin/?f=' + x.archivo.replace(/^.*\//, '').replace(/\.pdf$/, ''); };
+      bulletinCard.href = view(latest);
+      bulletinCard.removeAttribute('target');
       bulletinCard.querySelector('.date').textContent = latest.fecha;
       bulletinCard.querySelector('.day').textContent = latest.dia || 'Domingo';
       var archive = document.getElementById('bulletin-archive');
@@ -262,9 +265,7 @@
         list.slice(1).forEach(function (b) {
           var li = document.createElement('li');
           var a = document.createElement('a');
-          a.href = PIBF.imageUrl(b.archivo);
-          a.target = '_blank';
-          a.rel = 'noopener';
+          a.href = view(b);
           a.textContent = b.fecha;
           li.appendChild(a);
           ul.appendChild(li);

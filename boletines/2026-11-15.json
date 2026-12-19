@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Salmos 55:22",
+  "texto": "Echa sobre Jehova tu carga y el te sustentara; No dejara para siempre caido al justo."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Alaya Arriaza",
+   "fecha": "1 de Noviembre"
+  },
+  {
+   "nombre": "Valentina Ortiz",
+   "fecha": "6 de Noviembre"
+  },
+  {
+   "nombre": "Estiven Gamez",
+   "fecha": "8 de Noviembre"
+  },
+  {
+   "nombre": "Hna Sayda de Mejia",
+   "fecha": "9 de Noviembre"
+  },
+  {
+   "nombre": "Hna Arelis Perez",
+   "fecha": "10 de Noviembre"
+  },
+  {
+   "nombre": "Hno Rene Lopez",
+   "fecha": "23 de Noviembre"
+  },
+  {
+   "nombre": "Hno Damian Perez",
+   "fecha": "29 de Noviembre"
+  }
+ ],
+ "lectura": {
+  "titulo": "Hebreos 5 hasta 1 Pedro 5",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "2 Pedro: capítulo 1, capítulo 2 y capítulo 3"
+   },
+   {
+    "dia": "Martes",
+    "texto": "1 Juan: capítulo 1, capítulo 2 y capítulo 3"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "1 Juan: capítulo 4, capítulo 5"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "2 Juan, 3 Juan, y Judas"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Apocalipsis: capítulo 1, capítulo 2 y capitulo 3"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Apocalipsis: capítulo 4, capítulo 5 y capítulo 6"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Apocalipsis: capítulo 7, capitulo 8 y capítulo 9"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Servicio de Acción de Gracias",
+   "texto": "El domingo 29 de noviembre tendremos nuestro servicio anual de Acción de Gracias. Tendremos un tiempo de agradecimiento a Dios y un rico almuerzo de traje después del servicio. Traiga a sus familiares y amistades a agradecer a Dios por Sus bondades."
+  },
+  {
+   "titulo": "Banquete de Damas",
+   "texto": "Se aproxima nuestro banquete de damas anual para el sábado 5 de diciembre a las 6pm aquí en nuestra iglesia. El costo es de $20 por persona para la comida. Favor de anotarse con la hna Mary. No falte a este evento tan especial en el cual habrá enseñanza bíblica, juegos y cena. Traiga un regalo de $10 para un juego si gusta participar."
+  },
+  {
+   "titulo": "Banquete de Varones",
+   "texto": "Se invita a todos los varones de la iglesia a su banquete anual el sábado 12 de diciembre a las 6pm aquí en la iglesia. El costo es de $20 por persona para cubrir el costo de la comida. No se lo pierda, será un tiempo especial de enseñanza bíblica y de buen compañerismo."
+  }
+ ],
+ "notas": [
+  "Hoy no habrá práctica del coro",
+  "Limpieza esta semana: TODA LA IGLESIA"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

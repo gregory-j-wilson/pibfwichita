@@ -1,0 +1,145 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "2 Pedro 3:9",
+  "texto": "El Señor no retarda su promesa, según algunos la tienen por tardanza; sino que es paciente para con nosotros, no queriendo que ninguno perezca, sino que todos procedan al arrepentimiento."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Nicolle Hernandez",
+   "fecha": "2 de agosto"
+  },
+  {
+   "nombre": "Hna Carmen Moya",
+   "fecha": "5 de agosto"
+  },
+  {
+   "nombre": "Hno Carlos Covarrubias",
+   "fecha": "6 de agosto"
+  },
+  {
+   "nombre": "Hno Marvin Sanchez",
+   "fecha": "11 de agosto"
+  },
+  {
+   "nombre": "Hna Maria Urbina",
+   "fecha": "22 de agosto"
+  }
+ ],
+ "lectura": {
+  "titulo": "Ezequiel 25 hasta Daniel 4",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Ezequiel: capítulo 25, capitulo 26, capitulo 27 y capítulo 28"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Ezequiel: capitulo 29, capitulo 30, capitulo 31 y capitulo 32"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Ezequiel: capítulo 33, capitulo 34, capitulo 35 y capitulo 36"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Ezequiel: capítulo 37, capitulo 38, capitulo 39 y capitulo 40"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Ezequiel: capítulo 41, capitulo 42, capitulo 43 y capitulo 44"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Ezequiel: capítulo 45, capitulo 46, capitulo 47 y capitulo 48"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Daniel: capitulo 1, capitulo 2, capitulo 3 y capitulo 4"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Reunión de Jóvenes",
+   "texto": "Se invita a todos los jóvenes de 12 años en adelante a un servicio especial el sábado 16 de agosto a las 4pm. Tendrán un buen tiempo de compañerismo y aprendizaje de la Palabra de Dios. No falten!"
+  },
+  {
+   "titulo": "Desayuno de Varones",
+   "texto": "Se ofrece un delicioso desayuno a todos los varones de nuestra iglesia el sábado 23 de agosto a las 8am. No falte, será de bendición a su vida y a su hogar."
+  },
+  {
+   "titulo": "Conferencia de misiones",
+   "texto": "la Iglesia Templo Bautista de Dodge City nos invita a su conferencia de misiones el viernes 5 y sábado 6 de septiembre. Esta conferencia será de bendición a su vida. Aparte el tiempo para asistir."
+  },
+  {
+   "titulo": "Conferencia de Damas",
+   "texto": "Nuestra iglesia tendrá su tercera conferencia para damas el viernes 3 y sábado 4 de octubre. El tema este año es “MI Identidad en Cristo”. Marque su calendario para estar presente esos días y estemos orando que Dios use esa conferencia para ser de bendición a las damas de nuestra iglesia y a las damas que vengan de otras iglesias. Las hermanas de la mesa directiva tendrán una junta de planeación el próximo domingo a las 4:30pm; por favor no falten."
+  }
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Viernes",
+   "items": [
+    {
+     "nombre": "Instituto Bíblico",
+     "hora": "6:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "8:30 a.m. y 11 a.m."
+    }
+   ]
+  }
+ ],
+ "notas": [
+  "Favor de poner en silencio su teléfono.",
+  "Limpieza de Edificio esta semana: Familia Vazquez",
+  "Si gustan servir a Dios en el área de limpieza, favor de anotarse con el Hno.Pablo"
+ ]
+}

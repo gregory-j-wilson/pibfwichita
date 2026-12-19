@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Salmos 32:2",
+  "texto": "Bienaventurado el hombre a quien Jehová no culpa de iniquidad, y en cuyo espíritu no hay engaño."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Rigo Orellana",
+   "fecha": "10 de Octubre"
+  },
+  {
+   "nombre": "Hno Angel Ortiz",
+   "fecha": "13 de Octubre"
+  },
+  {
+   "nombre": "Hna Yosselin Covarrubias",
+   "fecha": "26 de Octubre"
+  },
+  {
+   "nombre": "Hno Kevin Escarraga",
+   "fecha": "27 de octubre"
+  }
+ ],
+ "lectura": {
+  "titulo": "Juan 19 hasta Hechos 24",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Juan: capítulo 19, capitulo 20 y capítulo 21"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Hechos capítulo 1, capítulo 2, capítulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Hechos: capítulo 5, capítulo 6, capitulo 7 y capitulo 8"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Hechos: capítulo 9, capitulo 10, capitulo 11 y capitulo 12"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Hechos: capítulo 13, capitulo 14, capitulo 15 y capitulo 16"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Hechos: capítulo 17, capítulo 18, capitulo 19 y capitulo 20"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Hechos: capítulo 21, capitulo 22, capitulo 23 y capitulo 24"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Servicio de Inauguración",
+   "texto": "Por la gracia y misericordia de Dios, nuestra iglesia se prepara para la inauguración del nuevo edificio para el jueves 12 de noviembre a las 7pm. Queremos tener algo especial y dedicar el edificio a Dios con toda la iglesia ese día. ¡Marque la fecha en su calendario y no falte! Si usted puede ayudar en la limpieza y/o remodelación del edificio, será de bendición no solo a la iglesia sino a usted mismo. Dedique un tiempo para esta labor, recuerde que es para Dios y el edificio será para uso de TODA la iglesia. Mateo 9:37"
+  },
+  {
+   "titulo": "Conferencia de Fundamentos",
+   "texto": "Nuestra iglesia tendrá su primera conferencia de fundamentos el viernes 13 a las 6:30pm y sábado 14 de noviembre a las 10am. Tendremos predicadores invitados. Haga planes para asistir y no faltar."
+  },
+  {
+   "titulo": "Venta de Pollo",
+   "texto": "El viernes 16 de octubre habrá una venta de pollo con tajadas con motivo de recaudar fondos para la conferencia. Haga su pedido con la hna Mary o Hna Ruth. A $18 el platillo"
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Familia Vazquez, Garza y Brewer"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

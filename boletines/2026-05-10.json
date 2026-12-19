@@ -1,0 +1,135 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Proverbios 31:30",
+  "texto": "Engañosa es la gracia, y vana la hermosura; la mujer que teme a Jehová, esa será alabada"
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Pablo Vázquez",
+   "fecha": "13 de Mayo"
+  },
+  {
+   "nombre": "Keiren Mejia",
+   "fecha": "13 de Mayo"
+  },
+  {
+   "nombre": "Hna Elisa Covarrubias",
+   "fecha": "17 de Mayo"
+  },
+  {
+   "nombre": "Pastor",
+   "fecha": "24 de Mayo"
+  },
+  {
+   "nombre": "Hna Irma Holguín",
+   "fecha": "31 de Mayo"
+  }
+ ],
+ "lectura": {
+  "titulo": "Salmos 5 hasta 32",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Salmos: capítulo 5, capítulo 6, capítulo 7 y capítulo 8"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Salmos: capítulo 9, capítulo 10, capítulo 11 y capítulo 12"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Salmos: capítulo 13, capítulo 14, capítulo 15 y capítulo 16"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Salmos: capítulo 17, capítulo 18, capítulo 19 y capítulo 20"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Salmos: capítulo 21, capítulo 22, capítulo 23 y capítulo 24"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Salmos: capítulo 25, capítulo 26, capítulo 27 y capítulo 28"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Salmos: capítulo 29, capítulo 30, capítulo 31 y capítulo 32"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Programa de Damas",
+   "texto": "Se invita a todas las damas a un programa especial el 30 de mayo a las 4pm. Se anima a que venga de gemela con otra hermana. Las que vengan más idénticas, se llevarán un premio. ¡No se lo pierda!"
+  },
+  {
+   "titulo": "Retiro de Parejas",
+   "texto": "La Iglesia Templo Bautista invita a las parejas de nuestra iglesia a ser parte de su retiro en Branson, Missouri, del jueves 4 al sábado 6 de junio. El costo es de $450 por pareja. Es una buena oportunidad para pasar un buen tiempo con su cónyuge y aprender qué quiere Dios con su matrimonio. Si desea asistir o quiere más información, favor de hablar con el Pastor hoy mismo."
+  },
+  {
+   "titulo": "Escuelita Bíblica de Verano",
+   "texto": "Se acerca la fecha de nuestra escuelita anual para todos los niños de 4 a 12 años. La fecha este año es Julio 22 al 24. Nuestro tema es “Pescadores de Hombres”. Invite a todos los niños que conozca a venir y conocer de Cristo."
+  },
+  {
+   "titulo": "Reunión de Jóvenes",
+   "texto": "La siguiente reunión de jóvenes es el sábado 13 de Junio a las 3pm. Anime a su joven a participar en esta actividad."
+  }
+ ],
+ "notas": [
+  "Hoy no habrá práctica del coro.",
+  "Limpieza esta semana: Familia Garza, Vázquez y Brewer"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Romanos 8:28",
+  "texto": "Y sabemos que a los que aman a Dios, todas las cosas les ayudan a bien, esto es, a los que conforme a Su propósito son llamados."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Rigo Orellana",
+   "fecha": "10 de Octubre"
+  },
+  {
+   "nombre": "Hno Angel Ortiz",
+   "fecha": "13 de Octubre"
+  },
+  {
+   "nombre": "Hna Yosselin Covarrubias",
+   "fecha": "26 de Octubre"
+  },
+  {
+   "nombre": "Hno Kevin Escarraga",
+   "fecha": "27 de octubre"
+  }
+ ],
+ "lectura": {
+  "titulo": "1 Corintios 9 hasta Galatas 3",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "1 Corintios: capítulo 9, capitulo 10, capitulo 11 y capítulo 12"
+   },
+   {
+    "dia": "Martes",
+    "texto": "1 Corintios: capítulo 13, capítulo 14, capítulo 15 y capítulo 16"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "2 Corintios: capítulo 1, capítulo 2, capitulo 3 y capitulo 4"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "2 Corintios: capítulo 5, capitulo 6, capitulo 7 y capitulo 8"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "2 Corintios: capítulo 9, capitulo 10 y capitulo 11"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "2 Corintios: capítulo 12, capítulo 13"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Gálatas: capítulo 1, capitulo 2 y capitulo 3"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Servicio de Inauguración",
+   "texto": "Por la gracia y misericordia de Dios, nuestra iglesia se prepara para la inauguración del nuevo edificio para el jueves 12 de noviembre a las 7pm. Queremos tener algo especial y dedicar el edificio a Dios con toda la iglesia ese día. Tendremos algo muy especial y una cena después del servicio. La cena será de traje, anótese con la hna Andrea. . ¡Marque la fecha en su calendario y no falte!"
+  },
+  {
+   "titulo": "Remodelación del Edificio",
+   "texto": "Si usted puede ayudar en la limpieza y/o remodelación del nuevo edificio, será de bendición no solo a la iglesia sino a usted mismo. Dedique un tiempo para esta labor, recuerde que todo lo que usted haga, es para Dios y el edificio será para uso de TODA la iglesia. Se invita a todos los hombres a ayudar en las tardes o si puede durante el día, hable con el Pastor. Las mujeres, favor de ponerse de acuerdo con la hna Andrea. Colosenses 3:23- “y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres.”"
+  },
+  {
+   "titulo": "Conferencia de Fundamentos",
+   "texto": "Nuestra iglesia tendrá su primera conferencia de fundamentos el viernes 13 a las 6:30pm y sábado 14 de noviembre a las 10am. Tendremos predicadores invitados. Haga planes para asistir y no faltar. Si usted puede apoyar con los gastos de la conferencia, por favor anótese con el pastor."
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Fam. Orellana y Fam. Gamez"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

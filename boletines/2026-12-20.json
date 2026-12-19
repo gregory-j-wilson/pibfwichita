@@ -1,0 +1,132 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Isaias 9:6",
+  "texto": "Porque un niño nos es nacido, hijo nos es dado, y el principado sobre Su hombro; y se llamará su nombre Admirable, Consejero, Dios Fuerte, Padre Eterno, Principe de Paz."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Darian Regalado",
+   "fecha": "4 de Diciembre"
+  },
+  {
+   "nombre": "Hno Carlos Gamez",
+   "fecha": "13 de Diciembre"
+  },
+  {
+   "nombre": "Hno Jonny Mejia",
+   "fecha": "15 de Diciembre"
+  },
+  {
+   "nombre": "Thiago Torres",
+   "fecha": "19 de diciembre"
+  }
+ ],
+ "lectura": {
+  "titulo": "Lucas capítulo 22 hasta Mateo capítulo 14",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Lucas: capítulo 22"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Lucas: capítulo 23"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Lucas: capítulo 24"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Mateo: capitulo 1, capitulo 2, capitulo 3, capitulo 4"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Mateo: capitulo 4, capitulo 6, capitulo 7, capitulo 8"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Mateo: capitulo 9, capitulo 10, capitulo 11, capitulo 12"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Mateo: capitulo 13, capitulo 14"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Servicio Navideño",
+   "texto": "No se pierda nuestro servicio Navideño el domingo 27 de diciembre. Habrá enseñanza Bíblica, drama presentado por los niños, cantos, regalos y mucho más. Es una buena oportunidad para invitar a sus familiares y amigos a escuchar el Evangelio. Después del servicio tendremos comida “de traje” para convivir como iglesia. Anótese con la hna Andrea para la comida."
+  },
+  {
+   "titulo": "Practica de Drama",
+   "texto": "Todos los niños que van a participar en el drama Navideño, se les pide que estén en la iglesia mañana lunes 21 de diciembre a las 7pm para practicar. También practicaran el sábado 26 a las 12pm."
+  },
+  {
+   "titulo": "Servicio de Fin de Año",
+   "texto": "Acompáñenos a despedir el 2026 y recibir el 2027 el jueves 31 de diciembre a las 7pm. Sera el ultimo servicio del año y esperaremos el nuevo año con predicación, cantos, cena, juegos y en oración. ¡No se lo pierda!"
+  },
+  {
+   "titulo": "Reunión de Obreros",
+   "texto": "Si Dios ha puesto en su corazón servirle en algún área de la iglesia, el domingo 3 de enero a las 4:30pm habrá una reunión para todos los que quieran obedecer a Dios en su llamado."
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30. Favor de dejar los espacios de estacionamiento frente al edificio para las personas mayores y/o con necesidades físicas.",
+  "Limpieza esta semana: Fam. Wilson y Fam. Mejia",
+  "Guardería: favor de mirar los calendarios en los baños,"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

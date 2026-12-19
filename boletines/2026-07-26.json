@@ -1,0 +1,155 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Mateo 4:19",
+  "texto": "Y les dijo: Venid en pos de mí, y os hare pescadores de hombres."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Hugo Aldana",
+   "fecha": "05 de julio"
+  },
+  {
+   "nombre": "Hno Greg Wilson",
+   "fecha": "03 de julio"
+  },
+  {
+   "nombre": "Pablito Gamez",
+   "fecha": "06 de julio"
+  },
+  {
+   "nombre": "Fabian Matute",
+   "fecha": "06 de julio"
+  },
+  {
+   "nombre": "Hna Idelkis Borges-Perez",
+   "fecha": "07 de julio"
+  },
+  {
+   "nombre": "Caleb Orellana",
+   "fecha": "11 de julio"
+  },
+  {
+   "nombre": "Shelcy Bardales",
+   "fecha": "22 de julio"
+  },
+  {
+   "nombre": "Hno Dago Bardales",
+   "fecha": "24 de julio"
+  },
+  {
+   "nombre": "Hna Ruth Orellana Jr",
+   "fecha": "31 de julio"
+  }
+ ],
+ "lectura": {
+  "titulo": "Jeremias 13 hasta 40",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Jeremias: capítulo 13, capítulo 14, capítulo 15 y capítulo 16"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Jeremias: capítulo 17, capítulo 18, capítulo 19 y capítulo 20"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Jeremias: capítulo 21, capítulo 22, capítulo 23 y capítulo 24"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Jeremias: capítulo 25, capítulo 26, capitulo 27 y capitulo 28"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Jeremias: capítulo 29, capítulo 30, capítulo 31 y capítulo 32"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Jeremias: capítulo 33, capítulo 34, capítulo 35 y capítulo 36"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Jeremias: capítulo 37, capítulo 38, capítulo 39 y capítulo 40"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Escuelita Bíblica de Verano",
+   "texto": "Gracias a todos los que participaron en la Escuelita Bíblica. Que Dios les bendiga en gran manera. Hoy después del servicio tendremos la rifa de la canasta en el comedor."
+  },
+  {
+   "titulo": "Conferencia de Jóvenes",
+   "texto": "Se requiere que todos los padres de los jóvenes que van a ir a la conferencia en Oklahoma, asistan a una junta importante hoy después del servicio vespertino (pm). Se estará dando información importante. También, los jóvenes tendrán venta de nachos y esquites a $2."
+  },
+  {
+   "titulo": "Picnic De la Iglesia",
+   "texto": "Nuestra iglesia tendrá su picnic anual el próximo sábado 1 de agosto en el lago Afton desde las 9am. Haga planes de asistir y pasar un buen tiempo como iglesia y como familia. Lleve comida para compartir y pelota para jugar."
+  },
+  {
+   "titulo": "Coro Infantil",
+   "texto": "Nuestra iglesia estará comenzando un coro infantil para todos los niños de 5 a 11 años el domingo 9 de agosto. Para más detalles hablar con la hna Andrea."
+  },
+  {
+   "titulo": "Conferencia de Damas",
+   "texto": "Se acerca nuestra conferencia de damas anual el viernes 2 y sábado 3 de octubre. El tema este año es “Maestras del bien”. Más detalles en el próximo boletín."
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Familia Pastoral y Familia Holguin"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

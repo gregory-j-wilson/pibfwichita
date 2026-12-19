@@ -1,0 +1,135 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "2 Corintios 4:16",
+  "texto": "Por tanto, no desmayamos; antes, aunque este nuestro hombre exterior se va desgastando, el interior no obstante se renueva de día en día."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Gaby Ortiz-Vargas",
+   "fecha": "7 de enero"
+  },
+  {
+   "nombre": "Hna Aurora Garza",
+   "fecha": "8 de enero"
+  },
+  {
+   "nombre": "Hno Jesus Hernandez Jr",
+   "fecha": "23 de enero"
+  },
+  {
+   "nombre": "Hno Jareth Hernandez",
+   "fecha": "29 de enero"
+  },
+  {
+   "nombre": "Hno Homero Ortega",
+   "fecha": "31 de enero"
+  }
+ ],
+ "lectura": {
+  "titulo": "Genesis capitulo 17 hasta capitulo 44",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Genesis: capítulo 17, capitulo 18, capitulo 19 y capitulo 20"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Genesis: capitulo 21, capitulo 22, capitulo 23 y capitulo 24"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Genesis: capitulo 25, capitulo 26, capitulo 27 y capitulo 28"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Genesis: capitulo 29, capitulo 30, capitulo 31 y capitulo 32"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Genesis: capitulo 33, capitulo 34, capitulo 35 y capitulo 36"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Genesis: capitulo 37, capitulo 38, capitulo 39 y capitulo 40"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Genesis: capitulo 41, capitulo 42, capitulo 43 y capitulo 44"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Oportunidad de Servir",
+   "texto": "Si Dios ha puesto en su corazón servirle en este nuevo año 2026, habrá una junta para todos los que actualmente sirven y gusten servir en algún ministerio de la iglesia, hoy a las 4:30pm."
+  },
+  {
+   "titulo": "Clases de Evangelismo",
+   "texto": "Comience el año sirviendo a Dios de la manera que Él mismo ordenó, ganando almas. Las clases de cómo ganar almas comenzarán el próximo sábado 10 de enero a las 10:30am."
+  },
+  {
+   "titulo": "Mesa Directiva",
+   "texto": "La mesa directiva tendrá una reunión de planeación el próximo sábado 10 de enero a las 5pm. Para mas información, favor de hablar con el Pastor."
+  },
+  {
+   "titulo": "Club de Señoritas",
+   "texto": "Estaremos comenzando un club para todas las jovencitas de 11 a 18 años este miércoles 7 de enero a las 7pm. El propósito es que las jóvenes desarrollen una vida espiritual que agrade a Dios."
+  }
+ ],
+ "notas": [
+  "Limpieza esta semana: Familia Orellana y Gámez",
+  "La actividad de la Amiga Secreta ya comenzó. ¡No olvide a su amiga!"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

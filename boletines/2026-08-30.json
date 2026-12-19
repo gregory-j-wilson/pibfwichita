@@ -1,0 +1,147 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Hebreos 13:8",
+  "texto": "Jesucristo es el mismo ayer, y hoy, y por los siglos."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Nicolle Hernandez",
+   "fecha": "2 de agosto"
+  },
+  {
+   "nombre": "Hna Jaqueline Covarrubias",
+   "fecha": "4 de agosto"
+  },
+  {
+   "nombre": "Hna Carmen Moya",
+   "fecha": "5 de agosto"
+  },
+  {
+   "nombre": "Hno Carlos Covarrubias",
+   "fecha": "6 de agosto"
+  },
+  {
+   "nombre": "Hno Rafael Covarrubias Jr",
+   "fecha": "7 de agosto"
+  },
+  {
+   "nombre": "Hno Marvin Sanchez",
+   "fecha": "11 de agosto"
+  },
+  {
+   "nombre": "Andrea Caceres",
+   "fecha": "14 de agosto"
+  },
+  {
+   "nombre": "Hna Maria Urbina de Sanchez",
+   "fecha": "22 de agosto"
+  }
+ ],
+ "lectura": {
+  "titulo": "Abdias 1 hasta Sofonias 3",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Abdias: capítulo 1, Jonás capítulo 1, capítulo 2"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Jonás: capítulo 3, capítulo 4, Miqueas capítulo 1 y capítulo 2"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Miqueas: capítulo 3, capítulo 4, capitulo 5"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Miqueas: capítulo 6 y capitulo 7"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Nahum: capítulo 1, capitulo 2, capitulo 3"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Habacuc: capítulo 1, capítulo 2 y capítulo 3"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Sofonias: capítulo 1, capitulo 2 y capitulo 3"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Programa de Damas",
+   "texto": "Se invita a todas las damas a un “día de campo”, el próximo sábado 5 de septiembre a las 5pm en la casa del Pastor. La comida será de traje. Habrá actividades para hacer, pero, sobre todo, enseñanza de la Palabra de Dios. No se lo pierda."
+  },
+  {
+   "titulo": "Dia Cultural",
+   "texto": "Se acerca nuestro día de cultural el domingo 13 de septiembre. Recuerde usar su traje típico de su país y traer comida típica de su país. ¡No se lo pierda!"
+  },
+  {
+   "titulo": "Conferencia de Damas",
+   "texto": "Se acerca nuestra conferencia de damas anual el viernes 2 y sábado 3 de octubre. El tema este año es “Maestras del bien”. El costo es de $15 por persona."
+  },
+  {
+   "titulo": "Conferencia de Fundamentos",
+   "texto": "Nuestra iglesia tendrá su primera conferencia de fundamentos el viernes 6 y sábado 7 de noviembre. Mas detalles en los siguientes boletines."
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Fam. Vazquez, Fam. Brewer y Fam. Garza"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

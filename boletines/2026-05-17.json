@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Isaias 43:2",
+  "texto": "Cuando pases por las aguas, yo estaré contigo; y si por los ríos, no te anegarán. Cuando pases por el fuego, no te quemarás, ni la llama arderá en ti"
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Pablo Vázquez",
+   "fecha": "13 de Mayo"
+  },
+  {
+   "nombre": "Keiren Mejia",
+   "fecha": "13 de Mayo"
+  },
+  {
+   "nombre": "Hna Elisa Covarrubias",
+   "fecha": "17 de Mayo"
+  },
+  {
+   "nombre": "Pastor",
+   "fecha": "24 de Mayo"
+  },
+  {
+   "nombre": "Hna Patty Brewer",
+   "fecha": "27 de Mayo"
+  },
+  {
+   "nombre": "Hna Irma Holguín",
+   "fecha": "31 de Mayo"
+  }
+ ],
+ "lectura": {
+  "titulo": "Salmos 33 hasta 60",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Salmos: capítulo 33, capítulo 34, capítulo 35 y capítulo 36"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Salmos: capítulo 37, capítulo 38, capítulo 39 y capítulo 40"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Salmos: capítulo 41, capítulo 42, capítulo 43 y capítulo 44"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Salmos: capítulo 45, capítulo 46, capítulo 47 y capítulo 48"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Salmos: capítulo 49, capítulo 50, capítulo 51 y capítulo 52"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Salmos: capítulo 53, capítulo 54, capítulo 55 y capítulo 56"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Salmos: capítulo 57, capítulo 58, capítulo 59 y capítulo 60"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Programa de Damas",
+   "texto": "Se invita a todas las damas a un programa especial el 30 de mayo a las 5pm. Se anima a que venga de gemela con otra hermana. Las que vengan más idénticas y sean más creativas, se llevarán un premio. ¡No se lo pierda!"
+  },
+  {
+   "titulo": "Retiro de Parejas",
+   "texto": "La Iglesia Templo Bautista invita a las parejas de nuestra iglesia a ser parte de su retiro en Branson, Missouri, del jueves 4 al sábado 6 de junio. El costo es de $450 por pareja. Es una buena oportunidad para pasar un buen tiempo con su cónyuge y aprender qué quiere Dios con su matrimonio. Si desea asistir o quiere más información, favor de hablar con el Pastor hoy mismo."
+  },
+  {
+   "titulo": "Escuelita Bíblica de Verano",
+   "texto": "Se acerca la fecha de nuestra escuelita anual para todos los niños de 4 a 12 años. La fecha este año es Julio 22 al 24. Nuestro tema es “Pescadores de Hombres”. Invite a todos los niños que conozca a venir y conocer de Cristo."
+  },
+  {
+   "titulo": "Reunión de Jóvenes",
+   "texto": "La siguiente reunión de jóvenes es el sábado 13 de Junio a las 3pm. Anime a su joven a participar en esta actividad."
+  }
+ ],
+ "notas": [
+  "Práctica del coro hoy a las 4:30pm",
+  "Limpieza esta semana: Familia Ortiz y Familia Hernández"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

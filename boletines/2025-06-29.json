@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Mateo 5:8",
+  "texto": "Bienaventurados los de limpio corazón, porque ellos verán a Dios."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Belén Sánchez",
+   "fecha": "6 de junio"
+  },
+  {
+   "nombre": "Hna Lucy Hernández",
+   "fecha": "21 de junio"
+  },
+  {
+   "nombre": "Hno Daniel Escarraga",
+   "fecha": "27 de junio"
+  }
+ ],
+ "lectura": {
+  "titulo": "Isaías 13 hasta 40",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Isaías: capítulo 13, capitulo 14, capitulo 15 y capítulo 16"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Isaías: capitulo 17, capitulo 18, capitulo 19 y capitulo 20"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Isaías: capítulo 21, capitulo 22, capitulo 23 y capitulo 24"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Isaías: capítulo 25, capitulo 26, capitulo 27 y capitulo 28"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Isaías: capítulo 29, capitulo 30, capitulo 31 y capitulo 32"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Isaías: capítulo 33, capitulo 34, capitulo 35 y capitulo 36"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Isaías: capitulo 37, capitulo 38, capitulo 39 y capitulo 40"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Servicio de Oración",
+   "texto": "Tenemos servicio de oración todos los jueves a las 7pm. Creemos en la importancia de la oración: “La oración eficaz del justo puede mucho.”- Santiago 5:16"
+  },
+  {
+   "titulo": "Conferencia de Familia",
+   "texto": "La Iglesia Templo Bautista de Dodge City, nos invita a su conferencia de Familia el jueves 10 de julio a las 6pm y termina sábado 12 a las 9am. Haga planes para asistir; será de bendición."
+  },
+  {
+   "titulo": "Escuela Bíblica de Vacaciones",
+   "texto": "Se invita a todos los niños de 4 a 12 años a nuestra escuelita Bíblica de Vacaciones, con el tema: “La armadura de Dios”. Comenzará el martes 15 de julio a las 7pm y continuará hasta el viernes 18 de julio. Se necesitan donaciones para comprar juguetes, dulces y comida para dar a los niños esos días. Si gusta donar, favor de anotarse con el hno Pablo."
+  },
+  {
+   "titulo": "Dia Familiar",
+   "texto": "Les invitamos a pasar un día de campo como familia el sábado 19 de julio en el lago Afton. Estaremos en el lago desde las 8am. ¡Marque su calendario y no se lo pierda!"
+  },
+  {
+   "titulo": "Conferencia de jóvenes",
+   "texto": "Se aproxima la conferencia en Indiana para jóvenes. Aun se pueden anotar si no lo han hecho; favor de anotarse con el vespertino; favor de estar presente."
+  }
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Viernes",
+   "items": [
+    {
+     "nombre": "Instituto Bíblico",
+     "hora": "6:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "8:30 a.m. y 11 a.m."
+    }
+   ]
+  }
+ ],
+ "notas": [
+  "Favor de poner en silencio su teléfono."
+ ]
+}

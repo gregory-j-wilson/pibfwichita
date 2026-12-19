@@ -1,0 +1,143 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Salmos 73:28",
+  "texto": "Pero en cuanto a mí, el acercarme a Dios es el bien; he puesto en Jehová el Señor mi esperanza para contar todas tus obras."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Alaya Arriaza",
+   "fecha": "1 de Noviembre"
+  },
+  {
+   "nombre": "Valentina Ortiz",
+   "fecha": "6 de Noviembre"
+  },
+  {
+   "nombre": "Estiven Gamez",
+   "fecha": "8 de Noviembre"
+  },
+  {
+   "nombre": "Hna Sayda de Mejia",
+   "fecha": "9 de Noviembre"
+  },
+  {
+   "nombre": "Hna Arelis Perez",
+   "fecha": "10 de Noviembre"
+  },
+  {
+   "nombre": "Hno Rene Lopez",
+   "fecha": "23 de Noviembre"
+  },
+  {
+   "nombre": "Hno Damian Perez",
+   "fecha": "29 de Noviembre"
+  }
+ ],
+ "lectura": {
+  "titulo": "2 Tesalonicenses 1 hasta Hebreos 4",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "2 Tesalonicenses: capítulo 1, capitulo 2 y capítulo 3"
+   },
+   {
+    "dia": "Martes",
+    "texto": "1 Timoteo: capítulo 1, capítulo 2 y capítulo 3"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "1 Timoteo: capítulo 4, capítulo 5 y capitulo 6"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "2 Timoteo: capítulo 1, capitulo 2, capitulo 3 y capitulo 4"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Tito: capítulo 1, capitulo 2, capitulo 3"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Filemon: capítulo 1"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Hebreos: capítulo 1, capitulo 2, capitulo 3 y capitulo 4"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Dia de Trabajo",
+   "texto": "Tendremos días de trabajo este próximo viernes y sábado en el edificio nuevo. Se necesita la ayuda de todos para estar listos para nuestra inauguración. Estaremos donando a la comunidad la ropa que esta en los salones, así que habrá oportunidad de evangelizar."
+  },
+  {
+   "titulo": "Ultimo Servicio",
+   "texto": "El próximo domingo será nuestro ultimo servicio en este edificio. Queremos tener algo especial. Tendremos nuestra ultima comida de traje aquí. Anótese con la hna Andrea para la comida y no falte a este servicio especial."
+  },
+  {
+   "titulo": "Servicio de Inauguración",
+   "texto": "Por la gracia y misericordia de Dios, nuestra iglesia se prepara para la inauguración del nuevo edificio para el jueves 12 de noviembre a las 6:30pm. Estaremos dedicando el templo a Dios. Tendremos algo muy especial y una cena después del servicio. La cena será provista por la iglesia ¡Marque la fecha en su calendario y no falte!"
+  },
+  {
+   "titulo": "Conferencia de Fundamentos",
+   "texto": "Nuestra iglesia tendrá su primera conferencia de fundamentos el viernes 13 a las 6:30pm y sábado 14 de noviembre a las 10am. Tendremos predicadores invitados. Haga planes para asistir y no faltar. Si usted puede apoyar con los gastos de la conferencia, por favor anótese con el pastor."
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Fam. Vazquez, Brewer y Garza"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

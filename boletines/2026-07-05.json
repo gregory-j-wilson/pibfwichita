@@ -1,0 +1,151 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Proverbios 4:5",
+  "texto": "Adquiere sabiduría, adquiere inteligencia; no te olvides ni te apartes de las razones de mi boca."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Greg Wilson",
+   "fecha": "03 de julio"
+  },
+  {
+   "nombre": "Pablito Gamez",
+   "fecha": "06 de julio"
+  },
+  {
+   "nombre": "Fabian Matute",
+   "fecha": "06 de julio"
+  },
+  {
+   "nombre": "Hna Idelkis Borges-Perez",
+   "fecha": "07 de julio"
+  },
+  {
+   "nombre": "Caleb Orellana",
+   "fecha": "11 de julio"
+  },
+  {
+   "nombre": "Shelcy Bardales",
+   "fecha": "22 de julio"
+  },
+  {
+   "nombre": "Hno Dago Bardales",
+   "fecha": "24 de julio"
+  },
+  {
+   "nombre": "Ruth Orellana",
+   "fecha": "31 de julio"
+  }
+ ],
+ "lectura": {
+  "titulo": "Isaías 25 hasta 52",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Isaias: capítulo 25, capítulo 26, capítulo 27 y capítulo 28"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Isaías: capítulo 29, capítulo 30, capítulo 31 y capítulo 32"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Isaías: capítulo 33, capítulo 34, capítulo 35 y capítulo 36"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Isaías: capítulo 37, capítulo 38, capítulo 39 y capítulo 40"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Isaías: capítulo 41, capítulo 42, capítulo 43 y capítulo 44"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Isaías: capítulo 45, capítulo 46, capítulo 47 y capítulo 48"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Isaías: capítulo 49, capítulo 50, capítulo 51 y capítulo 52"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Conferencia de Familia",
+   "texto": "La Iglesia Templo Bautista nos invita a ser parte de su conferencia de familia el jueves 16 de julio a las 6pm hasta sábado 18. Será de bendición; anótese con el Pastor para asistir y para hacer reservación de hotel."
+  },
+  {
+   "titulo": "Escuelita Bíblica de Verano",
+   "texto": "Se acerca la fecha de nuestra escuelita anual para todos los niños de 4 a 12 años. La fecha este año es Julio 22 al 24 de 6:30pm-8:30pm. Nuestro tema es “Pescadores de Hombres”. Invite a todos los niños que conozca a venir y conocer de Cristo. Si gusta cooperar para los gastos de la escuelita, favor de anotarse con Hno Pablo."
+  },
+  {
+   "titulo": "Conferencia de Jóvenes",
+   "texto": "Todos los jóvenes de 11 años en adelante están invitados a una conferencia juvenil del 4 al 6 de agosto en Oklahoma City. El costo es de $200 por joven, pero necesita dar un depósito de $30 lo más pronto posible."
+  },
+  {
+   "titulo": "Picnic De la Iglesia",
+   "texto": "Nuestra iglesia tendrá su picnic anual el sábado 1 de agosto en el lago desde las 9am. Haga planes de asistir y pasar un buen tiempo como iglesia y como familia."
+  },
+  {
+   "titulo": "Coro Infantil",
+   "texto": "Nuestra iglesia estará comenzando un coro infantil para todos los niños de 5 a 11 años en el mes de agosto. Para más detalles hablar con la hna Andrea."
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Fam. Vazquez, Fam. Garza y Fam. Brewer"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

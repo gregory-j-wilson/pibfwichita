@@ -1,0 +1,143 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Salmos 119:89",
+  "texto": "Para siempre, oh Jehová, permanece tu palabra en los cielos."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Alaya Arriaza",
+   "fecha": "1 de Noviembre"
+  },
+  {
+   "nombre": "Valentina Ortiz",
+   "fecha": "6 de Noviembre"
+  },
+  {
+   "nombre": "Estiven Gamez",
+   "fecha": "8 de Noviembre"
+  },
+  {
+   "nombre": "Hna Sayda de Mejia",
+   "fecha": "9 de Noviembre"
+  },
+  {
+   "nombre": "Hna Arelis Perez",
+   "fecha": "10 de Noviembre"
+  },
+  {
+   "nombre": "Hno Rene Lopez",
+   "fecha": "23 de Noviembre"
+  },
+  {
+   "nombre": "Hno Damian Perez",
+   "fecha": "29 de Noviembre"
+  }
+ ],
+ "lectura": {
+  "titulo": "Apocalipsis capitulo 10 hasta Salmos 8",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Apocalipsis: capítulo 10, capítulo 11 y capítulo 12"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Apocalipsis: capítulo 13, capítulo 14 y capítulo 15"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Apocalipsis: capítulo 16, capítulo 17 y capitulo 18"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Apocalipsis: capitulo 19 y capitulo 20"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Apocalipsis: capítulo 21 y capitulo 22"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Salmos: capítulo 1, capítulo 2, capitulo 3 y capítulo 4"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Salmos: capítulo 5, capitulo 6, capitulo 7 y capítulo 8"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Servicio de Acción de Gracias",
+   "texto": "El próximo domingo 29 de noviembre tendremos nuestro servicio anual de Acción de Gracias. Tendremos un tiempo de agradecimiento a Dios y un rico almuerzo de traje después del servicio. Traiga a sus familiares y amistades a agradecer a Dios por Sus bondades."
+  },
+  {
+   "titulo": "Banquete de Damas",
+   "texto": "Se aproxima nuestro banquete de damas anual para el sábado 5 de diciembre a las 6pm aquí en nuestra iglesia. El costo es de $20 por persona para la comida. Favor de anotarse con la hna Mary. No falte a este evento tan especial en el cual habrá enseñanza bíblica, juegos y cena. Traiga un regalo de $10 para un juego si gusta participar."
+  },
+  {
+   "titulo": "Banquete de Varones",
+   "texto": "Se invita a todos los varones de la iglesia a su banquete anual el sábado 12 de diciembre a las 6pm aquí en la iglesia. El costo es de $20 por persona para cubrir el costo de la comida. No se lo pierda, será un tiempo especial de enseñanza bíblica y de buen compañerismo."
+  },
+  {
+   "titulo": "Servicio Navideño",
+   "texto": "No se pierda nuestro servicio Navideño el domingo 27 de diciembre. Habrá cantos, regalos y mucho más. Es una buena oportunidad para invitar a sus familiares y amigos a escuchar el Evangelio."
+  }
+ ],
+ "notas": [
+  "Hoy no habrá práctica del coro",
+  "Limpieza esta semana: TODA LA IGLESIA"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Marcos 11:24",
+  "texto": "Por tanto, os digo que todo lo que pidiereis orando, creed que lo recibiréis, y os vendrá."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Nicolle Hernandez",
+   "fecha": "2 de agosto"
+  },
+  {
+   "nombre": "Hna Jaqueline Covarrubias",
+   "fecha": "4 de agosto"
+  },
+  {
+   "nombre": "Hna Carmen Moya",
+   "fecha": "5 de agosto"
+  },
+  {
+   "nombre": "Hno Carlos Covarrubias",
+   "fecha": "6 de agosto"
+  },
+  {
+   "nombre": "Hno Rafael Covarrubias Jr",
+   "fecha": "7 de agosto"
+  },
+  {
+   "nombre": "Hno Marvin Sanchez",
+   "fecha": "11 de agosto"
+  },
+  {
+   "nombre": "Hna Maria Urbina de Sanchez",
+   "fecha": "22 de agosto"
+  }
+ ],
+ "lectura": {
+  "titulo": "Ezequiel 9 hasta 36",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Ezequiel: capítulo 9, capítulo 10, capítulo 11 y capítulo 12"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Ezequiel: capítulo 13, capítulo 14, capítulo 15 y capítulo 16"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Ezequiel: capítulo 17, capítulo 18, capítulo 19 y capítulo 20"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Ezequiel: capítulo 21, capítulo 22, capitulo 23 y capitulo 24"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Ezequiel: capítulo 25, capitulo 26, capitulo 27 y capítulo 28"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Ezequiel: capítulo 29, capítulo 30, capítulo 31 y capítulo 32"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Ezequiel: capítulo 33, capítulo 34, capítulo 35 y capítulo 36"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Coro Infantil",
+   "texto": "Nuestra iglesia estará comenzando un coro infantil para todos los niños de 5 a 11 años el próximo domingo. Para más detalles o para anotar a su hijo(a) en el coro, hablar con la hna Andrea hoy mismo."
+  },
+  {
+   "titulo": "Programa de Damas",
+   "texto": "Se invita a todas las damas a un “día de campo”, el sábado 5 de septiembre a las 5pm en la casa del Pastor. La comida será de traje. Habrá actividades para hacer, pero, sobre todo, enseñanza de la Palabra de Dios. No se lo pierda."
+  },
+  {
+   "titulo": "Dia Cultural",
+   "texto": "Se acerca nuestro día de cultural el domingo 13 de septiembre. Recuerde usar su traje típico de su país y traer comida típica de su país. ¡No se lo pierda!"
+  },
+  {
+   "titulo": "Conferencia de Damas",
+   "texto": "Se acerca nuestra conferencia de damas anual el viernes 2 y sábado 3 de octubre. El tema este año es “Maestras del bien”. El costo es de $15 por persona"
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30pm.",
+  "Limpieza esta semana: Familia Ortiz y Familia Hernández"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

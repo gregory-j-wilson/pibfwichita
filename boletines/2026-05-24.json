@@ -1,0 +1,143 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Josué 1:9",
+  "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas"
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hno Pablo Vázquez",
+   "fecha": "13 de Mayo"
+  },
+  {
+   "nombre": "Keiren Mejia",
+   "fecha": "13 de Mayo"
+  },
+  {
+   "nombre": "Hna Elisa Covarrubias",
+   "fecha": "17 de Mayo"
+  },
+  {
+   "nombre": "Pastor",
+   "fecha": "24 de Mayo"
+  },
+  {
+   "nombre": "Hna Patty Brewer",
+   "fecha": "27 de Mayo"
+  },
+  {
+   "nombre": "Hna Irma Holguín",
+   "fecha": "31 de Mayo"
+  }
+ ],
+ "lectura": {
+  "titulo": "Salmos 61 hasta 88",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Salmos: capítulo 61, capítulo 62, capítulo 63 y capítulo 64"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Salmos: capítulo 65, capítulo 66, capítulo 67 y capítulo 68"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Salmos: capítulo 69, capítulo 70, capítulo 71 y capítulo 72"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Salmos: capítulo 73, capítulo 74, capítulo 75 y capítulo 76"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Salmos: capítulo 77, capítulo 78, capítulo 79 y capítulo 80"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Salmos: capítulo 81, capítulo 82, capítulo 83 y capítulo 84"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Salmos: capítulo 85, capítulo 86, capítulo 87 y capítulo 88"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Programa de Damas",
+   "texto": "Se invita a todas las damas a un programa especial el próximo sábado 30 de mayo a las 5pm. Se anima a que venga de gemela con otra hermana. Las que vengan más idénticas y sean más creativas, se llevarán un premio. ¡No se lo pierda!"
+  },
+  {
+   "titulo": "Retiro de Parejas",
+   "texto": "Si se anotó para el retiro de parejas y no ha liquidado su cuenta, favor de hacerlo antes del próximo domingo. Faltan solo 11 días para el retiro, del jueves 4 de junio al sábado 6 de junio."
+  },
+  {
+   "titulo": "Reunión de Jóvenes",
+   "texto": "La siguiente reunión de jóvenes es el sábado 13 de Junio a las 3pm. Anime a su joven a participar en esta actividad."
+  },
+  {
+   "titulo": "Escuelita Bíblica de Verano",
+   "texto": "Se acerca la fecha de nuestra escuelita anual para todos los niños de 4 a 12 años. La fecha este año es Julio 22 al 24. Nuestro tema es “Pescadores de Hombres”. Invite a todos los niños que conozca a venir y conocer de Cristo."
+  },
+  {
+   "titulo": "Conferencia de Jóvenes",
+   "texto": "Todos los jóvenes de 11 años en adelante están invitados a una conferencia juvenil del 4 al 6 de agosto en Oklahoma City. El costo es de $200 por joven. Mas detalles en los próximos boletines."
+  }
+ ],
+ "notas": [
+  "No habrá práctica del coro hoy. El servicio de la tarde hoy comenzará a las 6pm y no a las 5:30pm",
+  "Limpieza esta semana: Familia Gamez y Familia Orellana"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

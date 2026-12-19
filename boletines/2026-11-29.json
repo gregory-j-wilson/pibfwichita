@@ -1,0 +1,131 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "1 Tesalonicenses 5:18",
+  "texto": "Dad gracias en todo, porque esta es la voluntad de Dios para con vosotros en Cristo Jesús."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Sayda de Mejia",
+   "fecha": "9 de Noviembre"
+  },
+  {
+   "nombre": "Hna Arelis Perez",
+   "fecha": "10 de Noviembre"
+  },
+  {
+   "nombre": "Hno Rene Lopez",
+   "fecha": "23 de Noviembre"
+  },
+  {
+   "nombre": "Hno Damian Perez",
+   "fecha": "29 de Noviembre"
+  }
+ ],
+ "lectura": {
+  "titulo": "Lucas capitulo 1 hasta capítulo 7",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Lucas: capítulo 1"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Lucas: capítulo 2"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Lucas: capítulo 3"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Lucas: capitulo 4"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Lucas: capítulo 5"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Lucas: capítulo 6"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Lucas: capítulo 7"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Banquete de Varones",
+   "texto": "Se invita a todos los varones de la iglesia a su banquete anual el sábado 12 de diciembre a las 6pm aquí en la iglesia. El costo es de $15 por persona para cubrir el costo de la comida. No se lo pierda, será un tiempo especial de enseñanza bíblica y de buen compañerismo."
+  },
+  {
+   "titulo": "Banquete de Damas",
+   "texto": "Se aproxima nuestro banquete de damas anual para el sábado 19 de diciembre a las 6pm aquí en nuestra iglesia. El costo es de $15 por persona para la comida. Favor de anotarse con la hna Mary. No falte a este evento tan especial en el cual habrá enseñanza bíblica, juegos y cena. Traiga un regalo de $10 para un juego si gusta participar."
+  },
+  {
+   "titulo": "Servicio Navideño",
+   "texto": "No se pierda nuestro servicio Navideño el domingo 27 de diciembre. Habrá cantos, regalos y mucho más. Es una buena oportunidad para invitar a sus familiares y amigos a escuchar el Evangelio."
+  },
+  {
+   "titulo": "Servicio de Fin de Año",
+   "texto": "Acompáñenos a despedir el 2026 y recibir el 2027 el jueves 31 de diciembre a las 7pm. Sera el ultimo servicio del año y esperaremos el nuevo año con cantos, cena, juegos y en oración. ¡No se lo pierda!"
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro. Favor de dejar los espacios de estacionamiento frente al edificio para las personas mayores y/o con necesidades físicas. Si usted puede caminar sin problemas, favor de no estacionarse frente a la iglesia.",
+  "Limpieza esta semana: Fam. Vazquez, Garza y Brewer"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}

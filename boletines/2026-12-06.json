@@ -1,0 +1,131 @@
+{
+ "version": 1,
+ "versiculo": {
+  "ref": "Lucas 1:31-33",
+  "texto": "Y ahora, concebirás en tu vientre, y darás a luz un hijo, y llamaras su nombre Jesús. Este será grande, y será llamado Hijo del Altísimo; y el Señor Dios le dará el trono de David su padre; y reinará sobre la casa de Jacob para siempre, y Su reino no tendrá fin."
+ },
+ "bienvenida": "Bienvenidos a la Primera Iglesia Bautista Fundamental. Es nuestra oración que Dios bendiga su vida y a su familia.",
+ "cumpleanos": [
+  {
+   "nombre": "Hna Darian Regalado",
+   "fecha": "4 de Diciembre"
+  },
+  {
+   "nombre": "Hno Carlos Gamez",
+   "fecha": "13 de Diciembre"
+  },
+  {
+   "nombre": "Hno Jonny Mejia",
+   "fecha": "15 de Diciembre"
+  },
+  {
+   "nombre": "Thiago Torres",
+   "fecha": "19 de diciembre"
+  }
+ ],
+ "lectura": {
+  "titulo": "Lucas capítulo 8 hasta capítulo 14",
+  "dias": [
+   {
+    "dia": "Lunes",
+    "texto": "Lucas: capítulo 8"
+   },
+   {
+    "dia": "Martes",
+    "texto": "Lucas: capítulo 9"
+   },
+   {
+    "dia": "Miércoles",
+    "texto": "Lucas: capítulo 10"
+   },
+   {
+    "dia": "Jueves",
+    "texto": "Lucas: capitulo 11"
+   },
+   {
+    "dia": "Viernes",
+    "texto": "Lucas: capítulo 12"
+   },
+   {
+    "dia": "Sábado",
+    "texto": "Lucas: capítulo 13"
+   },
+   {
+    "dia": "Domingo",
+    "texto": "Lucas: capítulo 14"
+   }
+  ]
+ },
+ "anuncios": [
+  {
+   "titulo": "Banquete de Varones",
+   "texto": "Se invita a todos los varones al banquete anual este próximo sábado 12 de diciembre a las 7pm aquí en la iglesia. El costo es de $15 por persona para cubrir el costo de la comida. Favor de anotarse con el hno Pablo hoy mismo para saber cuántos asistirán. No se lo pierda, será un tiempo especial de enseñanza bíblica y de buen compañerismo."
+  },
+  {
+   "titulo": "Banquete de Damas",
+   "texto": "Se aproxima nuestro banquete de damas anual, el sábado 19 de diciembre a las 6pm aquí en nuestra iglesia. El costo es de $15 por persona para la comida. Favor de anotarse con la hna Mary lo más pronto posible. No falte a este evento tan especial en el cual habrá enseñanza bíblica, juegos y cena. Traiga un regalo de $10 para un juego si gusta participar."
+  },
+  {
+   "titulo": "Servicio Navideño",
+   "texto": "No se pierda nuestro servicio Navideño el domingo 27 de diciembre. Habrá enseñanza Bíblica, drama presentado por los niños, cantos, regalos y mucho más. Es una buena oportunidad para invitar a sus familiares y amigos a escuchar el Evangelio. Después del servicio tendremos comida “de traje” para convivir como iglesia."
+  },
+  {
+   "titulo": "Servicio de Fin de Año",
+   "texto": "Acompáñenos a despedir el 2026 y recibir el 2027 el jueves 31 de diciembre a las 7pm. Sera el ultimo servicio del año y esperaremos el nuevo año con predicación, cantos, cena, juegos y en oración. ¡No se lo pierda!"
+  }
+ ],
+ "notas": [
+  "Hoy si habrá práctica del coro a las 4:30. Favor de dejar los espacios de estacionamiento frente al edificio para las personas mayores y/o con necesidades físicas. Si usted puede caminar sin problemas, favor de estacionarse atrás.",
+  "Limpieza esta semana: Fam. Hernandez y Fam. Ortiz"
+ ],
+ "actividades": [
+  {
+   "dia": "Domingo",
+   "items": [
+    {
+     "nombre": "Oración de Varones",
+     "hora": "8:00 a.m."
+    },
+    {
+     "nombre": "Escuela Dominical",
+     "hora": "10:00 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "11:15 a.m."
+    },
+    {
+     "nombre": "Predicación",
+     "hora": "5:30 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "items": [
+    {
+     "nombre": "Estudio Bíblico",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "items": [
+    {
+     "nombre": "Servicio de Oración",
+     "hora": "7:00 p.m."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "items": [
+    {
+     "nombre": "Evangelismo",
+     "hora": "11 a.m."
+    }
+   ]
+  }
+ ]
+}
