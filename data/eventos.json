@@ -172,7 +172,7 @@
    "categoria": "especial",
    "fecha": "2026-12-27",
    "lugar": "856 S Green St, Wichita, KS 67211",
-   "descripcion": "No se pierda nuestro servicio Navideño, con enseñanza bíblica, drama presentado por los niños, cantos, regalos y mucho más. Después del servicio tendremos comida de traje para convivir como iglesia. Es una buena oportunidad para invitar a sus familiares y amigos a escuchar el Evangelio.",
+   "descripcion": "No se pierda nuestro servicio Navideño, con enseñanza bíblica, drama presentado por los niños, cantos, regalos y mucho más. Después del servicio tendremos comida de traje para convivir como iglesia. Es una buena oportunidad para invitar a sus familiares y amigos a escuchar el Evangelio. Anótese con la hna. Andrea para la comida.",
    "notificar": true
   },
   {
@@ -193,6 +193,26 @@
    "hora": "16:30",
    "lugar": "856 S Green St, Wichita, KS 67211",
    "descripcion": "Si Dios ha puesto en su corazón servirle en algún área de la iglesia, habrá una reunión para todos los que quieran obedecer a Dios en su llamado.",
+   "notificar": true
+  },
+  {
+   "id": "practica-drama-2026-12-21",
+   "titulo": "Práctica de Drama Navideño",
+   "categoria": "actividad",
+   "fecha": "2026-12-21",
+   "hora": "19:00",
+   "lugar": "856 S Green St, Wichita, KS 67211",
+   "descripcion": "Todos los niños que van a participar en el drama navideño deben estar en la iglesia para practicar. También habrá práctica el sábado 26 de diciembre a las 12:00 p.m.",
+   "notificar": true
+  },
+  {
+   "id": "practica-drama-2026-12-26",
+   "titulo": "Práctica de Drama Navideño",
+   "categoria": "actividad",
+   "fecha": "2026-12-26",
+   "hora": "12:00",
+   "lugar": "856 S Green St, Wichita, KS 67211",
+   "descripcion": "Todos los niños que van a participar en el drama navideño deben estar en la iglesia para practicar. Última práctica antes del Servicio Navideño del domingo 27.",
    "notificar": true
   }
  ]
