@@ -9,6 +9,9 @@
   var P = window.PIBF, B = window.BIBLIA;
   if (!root || !P) return;
   var esc = P.esc;
+  // On the main Boletines page (data-home) this shows the latest bulletin,
+  // with every past bulletin listed underneath.
+  var home = root.hasAttribute('data-home');
   var DIAS7 = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
   var I = {
     pdf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>',
@@ -26,7 +29,7 @@
     var d = P.parseDate(iso);
     return DIAS7[d.getDay()] + ', ' + d.getDate() + ' de ' + P.MESES[d.getMonth()] + ' de ' + d.getFullYear();
   }
-  function link(b) { return '?f=' + b.archivo.replace(/^.*\//, '').replace(/\.pdf$/, ''); }
+  function link(b) { return (home ? 'boletin/' : '') + '?f=' + b.archivo.replace(/^.*\//, '').replace(/\.pdf$/, ''); }
 
   // Bible links for a reading-plan line, e.g. "Mateo: capitulo 1, capitulo 2"
   function chips(text) {
@@ -57,11 +60,12 @@
     var i = list.indexOf(entry);
     var newer = list[i - 1], older = list[i + 1];
     var iso = f;
-    document.title = 'Boletín del ' + P.parseDate(iso).getDate() + ' de ' + P.MESES[P.parseDate(iso).getMonth()] + ' de ' + P.parseDate(iso).getFullYear() + ' - Primera Iglesia Bautista Fundamental';
+    if (!home) document.title = 'Boletín del ' + P.parseDate(iso).getDate() + ' de ' + P.MESES[P.parseDate(iso).getMonth()] + ' de ' + P.parseDate(iso).getFullYear() + ' - Primera Iglesia Bautista Fundamental';
     var pdf = P.imageUrl(entry.archivo);
     var h = '<header class="bol-head">' +
-      '<p class="bol-kicker"><a href="../">Boletines Semanales</a></p>' +
-      '<h1>' + esc(longDate(iso)) + '</h1>' +
+      (home ? '<p class="bol-kicker">Boletín de esta semana</p>' : '<p class="bol-kicker"><a href="../">Boletines Semanales</a></p>') +
+      (home ? '<h2 class="bol-title">' + esc(longDate(iso)) + '</h2>' : '<h1 class="bol-title">' + esc(longDate(iso)) + '</h1>') +
+      '<p class="bol-head-pdf"><a href="' + esc(pdf) + '" target="_blank" rel="noopener">' + I.pdf + ' Descargar PDF</a></p>' +
       (d && d.bienvenida ? '<p class="bol-welcome">' + esc(d.bienvenida) + '</p>' : '') +
       '</header>';
     if (!d) {
@@ -104,18 +108,36 @@
       h += '<div class="bol-grid"><div class="bol-col">' + main + '</div><div class="bol-col">' + side + '</div></div>';
     }
     h += '<div class="bol-pdf"><a class="btn btn-bold" href="' + esc(pdf) + '" target="_blank" rel="noopener">' + I.pdf + ' Ver el boletín original (PDF)</a></div>' +
-      '<nav class="bol-nav" aria-label="Otros boletines">' +
+(home ? archive(list, entry) :       '<nav class="bol-nav" aria-label="Otros boletines">' +
       (older ? '<a href="' + link(older) + '" rel="prev">‹ ' + esc(older.fecha) + '</a>' : '<span></span>') +
       (newer ? '<a href="' + link(newer) + '" rel="next">' + esc(newer.fecha) + ' ›</a>' : '<span></span>') +
-      '</nav>';
+      '</nav>');
     root.innerHTML = h;
+  }
+
+  function archive(list, current) {
+    var past = list.filter(function (b) { return b !== current; });
+    if (!past.length) return '';
+    var byYear = {}, years = [];
+    past.forEach(function (b) {
+      var y = (b.fecha.match(/\d{4}/) || ['Otros'])[0];
+      if (!byYear[y]) { byYear[y] = []; years.push(y); }
+      byYear[y].push(b);
+    });
+    return '<section class="bol-archive" aria-labelledby="bol-archive-h"><h2 id="bol-archive-h">Boletines anteriores</h2>' +
+      years.map(function (y) {
+        return '<h3>' + esc(y) + '</h3><ul>' + byYear[y].map(function (b) {
+          return '<li><a href="' + esc(link(b)) + '">' + esc(b.fecha.replace(/,\s*\d{4}$/, '')) + '</a>' +
+            '<a class="bol-archive-pdf" href="' + esc(P.imageUrl(b.archivo)) + '" target="_blank" rel="noopener" aria-label="PDF del ' + esc(b.fecha) + '">PDF</a></li>';
+        }).join('') + '</ul>';
+      }).join('') + '</section>';
   }
 
   P.loadData('boletines.json').then(function (list) {
     list = list || [];
     if (!f && list.length) f = list[0].archivo.replace(/^.*\//, '').replace(/\.pdf$/, '');
     var entry = list.filter(function (b) { return b.archivo === 'boletines/' + f + '.pdf'; })[0];
-    if (!entry) { root.innerHTML = '<p class="bol-none">No se encontró ese boletín. <a href="../">Ver todos los boletines</a></p>'; return; }
+    if (!entry) { root.innerHTML = '<p class="bol-none">No se encontró ese boletín. <a href="' + (home ? './' : '../') + '">Ver todos los boletines</a></p>'; return; }
     fetch(P.imageUrl('boletines/' + f + '.json'), { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; })
