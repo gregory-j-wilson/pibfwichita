@@ -97,7 +97,10 @@
    "fecha": "2026-11-15",
    "hora": "17:30",
    "lugar": "856 S Green St, Wichita, KS 67211",
-   "repetir": "semanal"
+   "repetir": "semanal",
+   "excepciones": [
+    "2026-12-27"
+   ]
   },
   {
    "id": "estudio-biblico",
@@ -106,7 +109,10 @@
    "fecha": "2026-11-18",
    "hora": "19:00",
    "lugar": "856 S Green St, Wichita, KS 67211",
-   "repetir": "semanal"
+   "repetir": "semanal",
+   "excepciones": [
+    "2026-12-30"
+   ]
   },
   {
    "id": "jueves-de-oracion",
@@ -182,7 +188,7 @@
    "fecha": "2026-12-31",
    "hora": "19:00",
    "lugar": "856 S Green St, Wichita, KS 67211",
-   "descripcion": "Acompáñenos a despedir el 2026 y recibir el 2027. Será el último servicio del año y esperaremos el nuevo año con predicación, cantos, cena, juegos y en oración. ¡No se lo pierda!",
+   "descripcion": "Acompáñenos a despedir el 2026 y recibir el 2027. Será el último servicio del año y esperaremos el nuevo año con predicación, cantos, cena, juegos y en oración. ¡No se lo pierda! La cena será de traje.",
    "notificar": true
   },
   {
@@ -213,6 +219,27 @@
    "hora": "12:00",
    "lugar": "856 S Green St, Wichita, KS 67211",
    "descripcion": "Todos los niños que van a participar en el drama navideño deben estar en la iglesia para practicar. Última práctica antes del Servicio Navideño del domingo 27.",
+   "notificar": true
+  },
+  {
+   "id": "sin-servicio-miercoles-2026-12-30",
+   "titulo": "No hay servicio el miércoles",
+   "tipo": "aviso",
+   "categoria": "otro",
+   "fecha": "2026-12-27",
+   "fechaFin": "2026-12-30",
+   "lugar": "856 S Green St, Wichita, KS 67211",
+   "descripcion": "Solo por esta semana, no tendremos servicio el miércoles 30 de diciembre, ya que tendremos el Servicio de Fin de Año el jueves 31 a las 7 pm.",
+   "notificar": true
+  },
+  {
+   "id": "reunion-de-jovenes-2027-01-16",
+   "titulo": "Reunión de Jóvenes",
+   "categoria": "actividad",
+   "fecha": "2027-01-16",
+   "hora": "16:00",
+   "lugar": "856 S Green St, Wichita, KS 67211",
+   "descripcion": "Se invita a todos los jóvenes y señoritas de 11 años en adelante a la primera reunión del año.",
    "notificar": true
   }
  ]
