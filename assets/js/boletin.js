@@ -29,6 +29,15 @@
     var d = P.parseDate(iso);
     return DIAS7[d.getDay()] + ', ' + d.getDate() + ' de ' + P.MESES[d.getMonth()] + ' de ' + d.getFullYear();
   }
+  // The reading plan runs Monday to Sunday of the week after the bulletin,
+  // e.g. "Lunes" in the Dec 27 bulletin is Monday, Dec 28.
+  function readingDate(iso, dia) {
+    var k = DIAS7.map(function (x) { return x.toLowerCase(); }).indexOf(String(dia).trim().toLowerCase());
+    if (k < 0) return '';
+    var d = P.parseDate(iso);
+    d.setDate(d.getDate() + (k === 0 ? 7 : k));
+    return d.getDate() + ' de ' + P.MESES[d.getMonth()].toLowerCase();
+  }
   function link(b) { return (home ? 'boletin/' : '') + '?f=' + b.archivo.replace(/^.*\//, '').replace(/\.pdf$/, ''); }
 
   // Bible links for a reading-plan line, e.g. "Mateo: capitulo 1, capitulo 2"
@@ -90,7 +99,8 @@
           (d.lectura.titulo ? '<p class="bol-sub">' + esc(d.lectura.titulo) + '</p>' : '') +
           '<ol class="bol-read">' + d.lectura.dias.map(function (x) {
             var c = chips(x.texto);
-            return '<li><strong>' + esc(x.dia) + '</strong><span class="bib-chips">' + (c || esc(x.texto)) + '</span></li>';
+            var dd = readingDate(iso, x.dia);
+            return '<li><strong>' + esc(x.dia) + (dd ? '<small>' + esc(dd) + '</small>' : '') + '</strong><span class="bib-chips">' + (c || esc(x.texto)) + '</span></li>';
           }).join('') + '</ol>');
       }
       if (d.cumpleanos && d.cumpleanos.length) {

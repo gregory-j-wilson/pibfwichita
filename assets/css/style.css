@@ -935,10 +935,11 @@ fieldset.field { border: 0; margin: 0 0 22px; padding: 0; }
 .bol-sub { margin: -6px 0 12px; font-weight: 600; color: #555; }
 .bol-read { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .bol-read li + li { border-top: 1px solid rgba(0, 0, 73, .1); }
-.bol-read li { display: grid; grid-template-columns: 92px 1fr; gap: 10px; align-items: center; padding: 10px 0; }
+.bol-read li { display: grid; grid-template-columns: 118px 1fr; gap: 10px; align-items: center; padding: 10px 0; }
 .bol-read li:first-child { padding-top: 2px; }
 .bol-read li:last-child { padding-bottom: 0; }
 .bol-read strong { color: var(--navy); font-size: 15px; }
+.bol-read strong small { display: block; margin-top: 2px; font-size: 13px; white-space: nowrap; font-weight: 600; color: var(--red); }
 .bol-bdays, .bol-acts { list-style: none; margin: 0; padding: 0; }
 .bol-bdays li, .bol-acts li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px dashed rgba(0, 0, 73, .14); }
 .bol-bdays li:last-child, .bol-acts li:last-child { border-bottom: 0; }
@@ -966,6 +967,7 @@ fieldset.field { border: 0; margin: 0 0 22px; padding: 0; }
   .bol-card { padding: 18px; }
   .bol-verse { padding: 22px 18px; }
   .bol-read li { grid-template-columns: 1fr; gap: 4px; }
+  .bol-read strong small { display: inline; margin: 0 0 0 8px; }
 }
 @media print {
   .site-header, .site-footer, .bol-nav, .bol-pdf, .bol-head-pdf, .bol-archive, .aviso-bell { display: none !important; }
