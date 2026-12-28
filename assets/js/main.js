@@ -163,9 +163,13 @@
       // Open on a category from the link, e.g. galeria-de-fotos/#valentin
       var fromHash = function () {
         var id = decodeURIComponent(location.hash.slice(1));
-        if (!id) return;
-        var ok = Array.prototype.some.call(select.options, function (o) { return o.value === id; });
-        if (ok) { select.value = id; apply(); filters.scrollIntoView({ block: 'start' }); }
+        var ok = id && Array.prototype.some.call(select.options, function (o) { return o.value === id; });
+        if (ok) { select.value = id; apply(); filters.scrollIntoView({ block: 'start' }); return; }
+        // No category in the link: open on the default one, if the page names it (data-default)
+        var def = select.getAttribute('data-default');
+        if (!id && def && Array.prototype.some.call(select.options, function (o) { return o.value === def; })) {
+          select.value = def; apply();
+        }
       };
       fromHash();
       window.addEventListener('hashchange', fromHash);
